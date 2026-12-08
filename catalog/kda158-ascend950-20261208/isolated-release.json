@@ -1,0 +1,6708 @@
+{
+  "scope": "Independent PR #158 KDAAscFwdOp baseline",
+  "toolchain_lock_sha256": "f40732e6bda586255550f638bc8c03ba1983eb9b00848b1c3de23d9d2337243f",
+  "runtime_packages": {
+    "torch": "2.13.0+cpu",
+    "torch-npu": "2.13.0rc1",
+    "tilelang": "0.1.15"
+  },
+  "hardware": {
+    "model": "Ascend950DT_9582",
+    "cube": 32,
+    "vector": 64
+  },
+  "source_base": "59c1cbd443404817538f8d02430450a319cf7e45",
+  "source_pr_head": "ae5bd0083b19466f9f4657365cb98af3188c8e4b",
+  "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+  "row_count": 46,
+  "raw_windows": 690,
+  "pending_cases": [],
+  "rows": [
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s1024-n16-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              1024,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              17
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "221469efca0c62ff81fcbbe221943cdb6aa38dc03927bcbec172da17494b11d9",
+      "latency_us": 37775.5658,
+      "samples": 15,
+      "latency_samples_us": [
+        37734.090000000004,
+        37760.568999999996,
+        37776.794,
+        37762.503000000004,
+        37784.553,
+        37782.706,
+        37776.666,
+        37774.051,
+        37819.685999999994,
+        37762.754,
+        37783.636,
+        37770.186,
+        37798.971000000005,
+        37773.659,
+        37772.663
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "77ecae4d5b73e12079a6e55ceb7364e4c1c4809a0f12b4b88681ec974b7c7818",
+        "3da6748396bfe0cec5b3f22ac249d48a8c0012ee85be75dcccd0115d4a99b9b4",
+        "002414a90af5a2b26ea6401728e31805c1e201635b9947d7c8833ce4a75a7178",
+        "e0c61d61e42013c470305d447c8281695857a2ae9418e604ce5012e616eb416b",
+        "d93807fcc69849fd0b9efef8e3152c3239488852fe8b74dce522662610f524a0",
+        "721fe7c95ed8b6c6b090a1d8feeb6f4367cb5fe5488078f7dddb48b4a8235738",
+        "29424c6b0daff8548f1ed6d963f687c74a46b2062f44147dcc3a8dbe33f399eb",
+        "d83b2dd3d40c455149a3f4610a8910d764378b73d58a548597b8cca8a8d8f45c",
+        "975d16e13bf468d536c63490b53290d0a59ddf8761ead8d55852746660e6b2d8",
+        "845de823f50e3c2e45b86caff64a02037b2049653f23770b64f7f26ebb14cabe",
+        "6486394a9292627c2e498fcc89603fef772cde77c917425c82e2f295775b6a24",
+        "3eeb2272c07ffd5128c2ed8e5d04bc999a8a124c753b7ab3fd1b6b4ac7202312",
+        "1bfa05cf20ee41f419bc1cf6f02aba5ce1da50412dfd75d5a6d4faa7accad137",
+        "c069cd77c0de9a7c0da370d23f437dfccc285a921daa5c22ce91805d2a0464ad",
+        "7d0044744164ff44835c12daee4ac910f490d0629c25f99f7d706e2e9a28c799"
+      ],
+      "guard_sha256": "f3d58b439f7a3d0a35049ddf560ed95cfbadea23846860f6cde3b6c96781a7be",
+      "seed": 1971220581,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s1024-n16-h12-float32-float32.tar.gz",
+      "portable_sha256": "9fbdc941f29bc6628ec4277a585d0b3c65d1f89054752778dc818f4e25d8fe0e"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s16384-n128-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              16384,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "6010aca9b678ff03732c5b496162118329beafa197c4f0205a49fd6d6a0f1f45",
+      "latency_us": 960202.09,
+      "samples": 15,
+      "latency_samples_us": [
+        960179.113,
+        960190.671,
+        960278.898,
+        960204.976,
+        960164.252,
+        960211.118,
+        960105.5730000001,
+        960157.291,
+        960041.279,
+        960437.214,
+        960212.591,
+        960269.231,
+        960286.047,
+        960193.991,
+        960099.105
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "3708523593c0838a46b218ff2d1f8689c56e5a03abf3201ae1052611b9156dbb",
+        "8552be7335c2226d126f6557dc0dcf97501322b60b86ee7c47f6828cbe217640",
+        "e08d64449b299c9f04fde61b27724c42203e54ea08df22a1cc3086009e5f3867",
+        "9977b9337855124aafd45ce26eccfd03175a6eaa7a1a0e9d28d937e961d7ccc5",
+        "2d229d32a0520dcc57653b2be09c5817dbc1c953f2a60631f7c9a2c1211fcfcd",
+        "7b164e6550c959d22e14ed0cc4d02a88a0327b4c58adb9a78f770337846e4591",
+        "888fcb7f2de3bcf06f75442dda9601bd0ce5461861b2c60fd12a78bdafbec879",
+        "dae4218a024d1dfc8b3c0d3a7499ffa9d63b1157185c7920dbc13021d1130d8e",
+        "2270d3e12203041a207280aa1828f9e6bc30c57cedb18717c2eee5cf11d11f15",
+        "e6282693c9b540464175fa691f1efa67c03ccce04880ed4f8e951c8d067c3b62",
+        "f9379e01e28583369985c3477873d7ccd2fce0ec26c70b6c45b560b3350c673b",
+        "5190689e62544b7bcb0c3178ef374739defde0c795942487bae829725660c380",
+        "6141b68848fcb26e132c6f916d6489280353cfa45b39d384cd08e6230c5b78f7",
+        "a9b93887e5200523de408c1dd44bc34245c5b28fbd91d5fef03919dc443da71b",
+        "3695c8715044c93b8a5b439dddacb935d11ffa98640f4c7a1ef673c32726ee56"
+      ],
+      "guard_sha256": "6abcf7cd51722f6783c843c27418036d03137240ffd44bca68ef971cc3663659",
+      "seed": 2925170882,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s16384-n128-h96-float32-float32.tar.gz",
+      "portable_sha256": "d4a82364a3ba015960ce26e009de9c07c2fbfa7a556afe08cb150914d7cd8f9c"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s16384-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              16384,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "32da6daaa3bf2b258c632c385a331dbe3d807a38b0502d7438d622dfa866d99a",
+      "latency_us": 669638.4922666666,
+      "samples": 15,
+      "latency_samples_us": [
+        669640.137,
+        669568.474,
+        669603.679,
+        669559.795,
+        669544.769,
+        669607.304,
+        669759.203,
+        669596.67,
+        669662.46,
+        669813.66,
+        669793.715,
+        669574.72,
+        669640.061,
+        669668.591,
+        669544.146
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "3d0480916c49d75b3faf6e400b275d967bffedbb6fa72cff7006462c7f5fba1c",
+        "b4c221d7e01cfeb232f0dec15f310212ee4be5b069627ed938b606417bc25fa3",
+        "2501d6aa309176dadbbd459d108868143f90d6866c7fff4ef93d677bf126b1c3",
+        "3e59e58b5dff607367a072e9d8f867d88c334d5067c8ec554a0d9f4f0de115ea",
+        "f22eff2a8a092b79177554d90c4d0d1cd207bd8da6ca60c8ee956d1eb03819b6",
+        "2cd1d02e359b0257800bd10cc7eb735b21e2db75d295e8e0cbe5181fd885675b",
+        "b9b2aa6f08f031071b93bfe91692be04227356742ddf4746b76e526b1ce48552",
+        "01f56c92939ee999c2910d12a8e02beb41e8177291f8e664045e85372f6d612e",
+        "b449d8c79322d688eddf6cb776a6cecc4cf71c005b4d7f7fd9d5c3e21789da7f",
+        "1de37e5c96e6311387ab53e463e002caa50958c83ba749e219917cd659aa857c",
+        "5162a510a72ef30f7f5318ef4d00bd951784a11d7908ba44e03b6c43479790bb",
+        "a8ade6b26d0148de75659ced19c8aa9d241b0af1137ec0fc5514c6dfc11080fa",
+        "f005920cab4c869005a0557fcd42977913f4d169808193f40a6dea184f4507e4",
+        "e72e636508e595c9e3c3ae0997897e83bd4ae021d8eef0fe057359a0b14f10bd",
+        "99463d486a263e74252d9a7beba049c9086ba32800a8390118e538ac56f29461"
+      ],
+      "guard_sha256": "431e52249cb1da5336338d2a52716cd570b010e4d9051ef5fe8d944fb5bf66ea",
+      "seed": 2786253436,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s16384-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "97f99a89ae9771b4e70d4fd0ba9f822d5c877885ae99e6ffd3e18ecc0678662f"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s16384-n64-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              16384,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "b5a2a551afd8227c57b4499112ae63a831c4e6606cbb7d0f40afc0722e631413",
+      "latency_us": 604555.3842666667,
+      "samples": 15,
+      "latency_samples_us": [
+        604479.298,
+        604677.384,
+        604490.516,
+        604685.0279999999,
+        604492.715,
+        604660.37,
+        604495.354,
+        604405.135,
+        604529.0059999999,
+        604402.73,
+        604709.995,
+        604575.967,
+        604527.6649999999,
+        604515.363,
+        604684.238
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "0d66436911a40958dad0769a0d1076a85df5002b24c3a30f51cffbc5cc45dbf0",
+        "41ad39e3f488d79c83d2246b36d2d79b4adee6aec195f38fbccd42f1f4460c9a",
+        "9107d098e54d57179204ae22f2af727bd6e3a3eb6f8ff76022514630d7302589",
+        "cd341d668ec9f790c0188c897c0788b93cbfb28a9f316abc9acf0ef5ece7d1e0",
+        "6af724ba4cfa5b15a9a2016cdc4bcfbf8a1539135be593e856040f3c71d64c18",
+        "7258817322bb1bfc29651c56a7891988771e45302cad57b0706aa9df92733515",
+        "6bdac0226126adf7c7ce2f21fba617e6c4262b2e69b614d05b0ca991cd66b00f",
+        "f4fbbda2aa1c07fee47209bc4f0cd7d02d02e09a7ddd6a2d46195b329281c28b",
+        "29bbc2903fae5bc28036a7374ee2255309062277acd34cd846a9671dccae7b00",
+        "b4522769850e8977c049ad632f9c2fd7d93dcaf1121dfa4447ad2122f445f3c6",
+        "63caade0c53efb55b567690835ad9f017223dc85ffe56b3839491876f805ff33",
+        "6a5d3bdde70e232e0ed7cf8fa3178deb3aac63f9e1358f52d5bfe92f884cd9c7",
+        "8b5aeb29aac14b7cdcb6370e42c2114a83153720445c7ce89b818b55d855fd33",
+        "8a5b1063ba0ac82255c7e691df6a5df42c45639d1b8c8814604d204f8ab0446e",
+        "bd8c2d075872eacb5399b151e2f0fc0e3c0190b6946caf7176209f9a13ffbbf5"
+      ],
+      "guard_sha256": "0ef5bf2c19ddaa7a7577bde8e651947d1bb1305d0b3addbc47a20e16dc27b4d1",
+      "seed": 459177205,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s16384-n64-h12-float32-float32.tar.gz",
+      "portable_sha256": "55fcdbfd9c3dfbc24e145ca9f31bf1c702782844baf36dc7567adc88259b5432"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s2048-n16-h48-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              48
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              2048,
+              48
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              17
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              6144
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              16,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              16,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "697ddc7965dbc37d43b0a11a2ba8a82d400cc3f7c1313a3763d1d19549b190e9",
+      "latency_us": 95874.19946666667,
+      "samples": 15,
+      "latency_samples_us": [
+        95887.70300000001,
+        95886.638,
+        95869.30099999999,
+        95885.28,
+        95865.302,
+        95851.456,
+        95888.453,
+        95872.626,
+        95862.563,
+        95856.03600000001,
+        95879.565,
+        95883.276,
+        95888.611,
+        95886.869,
+        95849.313
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "a9c969c885842dda2bffff8053a58456afc3d034b382669db8afeac391c3dae2",
+        "00319dd2b1b42d0bf81ca1e1ab43f4888c66dac19f9e93bfe52294ddcc60cf59",
+        "33bf24b460f028cd0258b3c199f2ffdc0e443b3aec97d781acea4df521f608e9",
+        "a2e944843119036bf78f3040cd2a678f931ed5cb5085645678884509af97e6ee",
+        "0e3a8c1db8b8e51574540364f1c572bc38c42c70b039047ad4bffe20b7c520ac",
+        "d415c7cdcee85766a4d2784a1dcb6a9cdc7086b7036c74b2111093057c5c945a",
+        "bc96b4a50257ec03be704c2514faa78ddf15a4a50905db8bc0eb6c6d0bd0addd",
+        "f727d5a8904ad99e616c010fd82bed705453eb9c02b9a863056ca540f4ff4260",
+        "76b2bb0c69dfef500fb3ee0a7290ed70e884f7a3b929c5df5f1a99c66e48d0ad",
+        "e7678805fc8be9a8a7a6b88ecbfdc5f6e57d3b8cfa717aa4d5f3ec55c5499052",
+        "a930d1a184797d51a52163356c0534016306a56c44c59fedf5bd9544c958f390",
+        "8d4cca3cd9c1b0d734b7c1e031cf1b288eb63a40ff7fce209edbcb4a1c674e0d",
+        "8f9ab39bcdcc048c630e20969808fa0df8269bee94f6bf53923af3146f03024a",
+        "2a773a76a427f22461f04c1c91c4a699250eb838ac92b09773fdb056627b16de",
+        "58824babb789698316ebc17a7f2127276d7ab8aee5112902297bcb93f81f818e"
+      ],
+      "guard_sha256": "0bdcad101490c6d81f20ae10c59ada26e6d3d800cabefcb88ed03ce2d7570791",
+      "seed": 3550906225,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s2048-n16-h48-float32-float32.tar.gz",
+      "portable_sha256": "323a9576fdb378f10b3d970d4e8c4f2b8d9fd91363366eb6a1b2dcb637df9783"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s2048-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              2048,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "52c4c54b41f5a57e49ff2e2c90776382b24848512161331f2c31152857508a7e",
+      "latency_us": 83844.09340000001,
+      "samples": 15,
+      "latency_samples_us": [
+        83822.467,
+        83841.483,
+        83867.22899999999,
+        83857.399,
+        83869.896,
+        83820.258,
+        83861.51800000001,
+        83844.465,
+        83823.138,
+        83859.272,
+        83832.687,
+        83865.989,
+        83828.355,
+        83844.54800000001,
+        83822.697
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "6a6f716ce6ac9c83245a0cf55976b0a66c0ef644853377a83990b5ef71998529",
+        "dcd7c741e53515c695e9e7a761db77b125339b29339e8996d3c86605bed59c54",
+        "50713dd18c66d587746b5f83ffb9e31aeacfb3d18bc470b81e1ad955dc76cc62",
+        "cf6724f5598f49f3695184c140a189f8a70fd21db23f7bfb766792b66954079c",
+        "936a2845e6f734f95f57f9cc2b32f2a5477b05b303777d4871501e40bba37041",
+        "28d5531931d01ff196f4621abc5e8abec16854c09ab95586a8483931e2d29e2f",
+        "a9c04e45e7e79739114f3f75197cf71a916600d1bdd4bec25198cb32c421c0e1",
+        "2f07baa862694fff36558f3464aa98c598413e07b38bbbd2724cb5d369891b06",
+        "fc039424c13e8018f59eeba7e04c311b49068b05e6c932f5be734529bd29a0c8",
+        "4e4c4a632aa4026c5a54e4e434b96106b80b094e2b8c8b8c5756f15da84e8b6a",
+        "421174f304932e52ccfa77ba2a2139ce2a5b817911d3db4aedcd4c52f6c21697",
+        "ef97f13022a84c17a38a3ca943bfceb541764fff7510cb6ee229e68a9a61bf2f",
+        "4207cc16b8f379715189438ab60e68df4f692b9318e18593a9c3a3e6cccd0c7b",
+        "f4efdc1f0803e13f7d048cb2ea252b98efa7569f6b018ef57926607cf3333c93",
+        "c82a7710bf6da5dd93d4c971772c2261ec16407cd9b1e5df141afc385ecd7a08"
+      ],
+      "guard_sha256": "a85291b74bf314ed8ac5a9d74d54bd52451498f2ec1624626ba353cce4ec6998",
+      "seed": 1921704048,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.62939453125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s2048-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "79cbef1e8f77fa592851000d4ed288e223c402b58325451a4eb904687434e7c3"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s32768-n128-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              32768,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "b26113cc051ba63b5a336b947544185d6b5238df6cf4e512cde9a752c998dc60",
+      "latency_us": 1209231.0236,
+      "samples": 15,
+      "latency_samples_us": [
+        1209073.6130000001,
+        1209510.125,
+        1209076.205,
+        1208970.962,
+        1209407.021,
+        1209003.2989999999,
+        1209147.6849999998,
+        1209307.079,
+        1209343.928,
+        1209095.157,
+        1209146.401,
+        1209481.34,
+        1209086.758,
+        1209261.3969999999,
+        1209554.384
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "01cb0525cf85ff2404879234d2c86df4453a84d6df652a6a009c7437c91d9a92",
+        "e3ca7e470913240a773c968d91327d992c5bade271b5ba6bd5db2c28c58ea8ba",
+        "28d07205f50a546b0f6b5221be4ea75f1a402404625acdae15853347a2532d03",
+        "2f587a08bcc1f955f3793cbe26bb0a5e2683b6d6ca223b78dea69b7267967962",
+        "86a2c8310c5b773da6153c4608987e7d2566c4b6bc9da563d290a720d7c52898",
+        "8579fc7a0da83408198cd9336c198e11088b98201a3b0429271eb8195418eb0d",
+        "e12786ddeb86e5e0f840e7e5bd7ab149c0e06e4a5ca1f8bf3d8628a9b1e2e637",
+        "101d2f33efc53c94b3325374a726b74e022916c01aaffdc10f2fab61398c25a7",
+        "9e4204238db764d43469b90783a3f6923723e84f242a70ee8f316eaddc4b4a6f",
+        "0f911f23f0246d79f5127865c24d820d2191c46089924f048320c847df042512",
+        "9675659a4569eb3551580b8acc5c80b785b8a61b8ff6770305d970adb539f18d",
+        "147b9fadec80742d790e693f362b60c5db8955552f6b1eed1b6ecd4ddd9336aa",
+        "417846fe1ffb3d86f6567242ecca3bc0c80e764c6519e0a2ffc8364173e08424",
+        "dfc8c12a8f0ab05789bfc52729b8995dc4017c7b55f2c9e6c3aef410cf7afe80",
+        "ff6004a62e393d3fe9ddd8995b8858dffaf77635cdbff0c70ac3d2de6c71dfd4"
+      ],
+      "guard_sha256": "e27acb33055388c66be2b73ac473c48ecfa4d04184dcb3f3bcf0c0faa52ee5b0",
+      "seed": 3307792755,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s32768-n128-h12-float32-float32.tar.gz",
+      "portable_sha256": "b986980c097b58cdcaf1e55faa6abbaf97ea672a70fdc31806e68421e1f342cc"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s32768-n64-h48-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              48
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              32768,
+              48
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              6144
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "1e9fe429aa394c1f93bf1913d616518d3929ab8294e8d278b4c425b220d9500a",
+      "latency_us": 1533812.0061333333,
+      "samples": 15,
+      "latency_samples_us": [
+        1533801.394,
+        1533997.4870000002,
+        1533588.6809999999,
+        1533843.682,
+        1533861.305,
+        1533676.2289999998,
+        1533712.904,
+        1533810.829,
+        1533907.734,
+        1533795.488,
+        1533985.305,
+        1533904.3220000002,
+        1533624.831,
+        1533911.507,
+        1533758.3939999999
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "ac7c87abfc9e5991e3535915e521cd3423e62571fbc45e0ff22f5f04aa8514bd",
+        "3d1012a2cf00e207d155a41931ee1285a30a1cf38e394b65503a902888dfe061",
+        "227a127bf25fef4882c97058049d21012adefdd509097b0fc574692126eeadcb",
+        "1faeafecb6e8e77518cdbb2ae641d77a3e202344773105abc2b953b0bc498503",
+        "e3cd9dd6776c0b4162b66856c199bbfe734fbb05d197464fbadb152201f5fd92",
+        "615002e92171df1d89d4be0d55ae45b6fb6c60ff35c61f9344ccb8700ebff9a2",
+        "e420e2709805b4afd755096141027877910cb63c921777117e3153b2e0f22630",
+        "f85752c766f2a71d8ef57d3beda3d78ccc4af4c75504dcdf0ff750c7ad7bf858",
+        "0d5608e03385b4e8d1ff400ef9acf4da8202bbc836299d943e0dac3f0ea46805",
+        "d609bbe79cc1a1761924872eea4e3b089e176a3c7a59d94388adebce2f497108",
+        "170dd38627adaa7f183ac8a2cac3d1530e59b5decfd8f8f4cb84a9ce3c4c85fb",
+        "8e8acff56f6ef515a4cfc070048e8e6cd2c61139c3d166eddf415e016768994c",
+        "9bb702ce1f2a5f3c2a4990fdff8c7611bb919ab71c7b4c64d0a484f1010dd594",
+        "b822685a78982de7171ae9356687e3ccc1e5f9f2f286af07103c958d1bac5765",
+        "00ff26c1046a188bc4a831e84353f646dd918d23fccc6a59437497388a073286"
+      ],
+      "guard_sha256": "e75818fc3f3833b4515627590b5266f162dda733756db4e856074dc224674b49",
+      "seed": 165289787,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s32768-n64-h48-float32-float32.tar.gz",
+      "portable_sha256": "6b652d18214f4f5f9e3cbc8bd3776980869a466d336e10256fa0c1f658c7f907"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s4096-n16-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              4096,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              17
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "fcff89870a4fee3de2937fcea458d596d36cbd0bdffa4c894d8adffd3ad0c55d",
+      "latency_us": 150984.09980000003,
+      "samples": 15,
+      "latency_samples_us": [
+        150989.081,
+        151053.98500000002,
+        150991.26499999998,
+        151015.874,
+        150904.89800000002,
+        150963.777,
+        150954.358,
+        150983.851,
+        150978.625,
+        150969.24899999998,
+        150965.818,
+        151078.769,
+        151027.322,
+        150928.30599999998,
+        150956.31900000002
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "38d7fb15e4e605a3b85c29cfc6e2216e6c43b505e12b92a1ac8ee70ca1188dcb",
+        "676a1a1330eb51f4a97aba069f2de6b1e20a43fde185a3b6727ce73c15a10e8b",
+        "8fa36f8ac06af0d5ca083a292a0e80724f9a5df8cbdc469b410542474fac52a0",
+        "764019d9be526a64b69a7574c49275570115f9e74a848751125d88cbda13cc5a",
+        "eea4ef70f05106822d512ae282fa4fd91ef300302503232ff85e423c442b07f3",
+        "26992527625dc1ba5fffde170bee417c57b03524d5e265b4e73e7bae662ef477",
+        "f53f7573357b54fc43afe1d412c21fa0d28b1e8bb537cc0d5cf487ca9736d095",
+        "d22ae275e4eb8749b3179d9d414e806252173ff1a13f8da3f3cd79c46049e1bd",
+        "dce0e0f49f2a61794685e81a972ca61362f00e93654a3cc9f29f80b453a0adcc",
+        "8d7fbcf0582c53206761fc29db3e5fd3c532c726e3ca234639f0ff9909afa065",
+        "52605a7939512473ea341af3813b8129d0c1e4bb231da755a21015ee5de01b9c",
+        "48b1475d58855b79e312b5de95654f63f7d5946ca994bebd7e502ef99f399e78",
+        "938e753ce0d02c0aae5d790e58df1fe517180a3d2dbe8b9fd3d4348c3908ecd2",
+        "a2a405e0f98606ace8cbaf096bf25532f2fa0028175708a2cfce2c93f3f50495",
+        "f3d0909451a2c7f6bc5ae822de9c40fb1f2a5e7c2c4e1b98c201f7ed403ca606"
+      ],
+      "guard_sha256": "770f8dbe84ad600ba974193a12e8ed9c34a2052735eebbe03b413ade59bf9513",
+      "seed": 2891691370,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s4096-n16-h12-float32-float32.tar.gz",
+      "portable_sha256": "79cc0b0b67a3c8ba406d2c90766afaf47b3036e631222f2857b7ac317c4b60de"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s4096-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              4096,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "c2e420dc6bcf72fa92ccf555abd7446ae0fa4624f52e7fa017be786b08e7d6ea",
+      "latency_us": 167476.21519999998,
+      "samples": 15,
+      "latency_samples_us": [
+        167494.93899999998,
+        167495.821,
+        167459.41,
+        167419.04400000002,
+        167480.817,
+        167479.627,
+        167500.023,
+        167427.84900000002,
+        167494.522,
+        167473.09100000001,
+        167461.423,
+        167461.76,
+        167503.54100000003,
+        167558.333,
+        167433.02800000002
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "a65695047fb6f85c8613f1ecdb8a34addffbdedc5763c9e43315b4417db21d7a",
+        "bb5c5ef3ef08284b95c4906760d080ed9556051c9fa7a4b3559a8c7fefe001bc",
+        "0075f807974202b9f5cdac77033c56d8cef7d19b9783969983ccf12a010ade06",
+        "c472fa76d86559bccf06573f0eb45541f1e33aa3cb00fc8c6ffa1944b80daa85",
+        "d7d0c206365a3292bec10be9cb82b995b115463800d892273bef0d074a59ed43",
+        "39d56506d9d9f7932c98fa931f558530472a40577cf3406d561d44a7103f1aa5",
+        "4daf4eeb6fb3be22293f7b7bf2f46a18b71f66f30ff4c6f1f686ae4d132f7327",
+        "a37634f55934c16b9f64263901f751b0d74a0889b8e41c380795ae626767748f",
+        "fd7686d84cad2f28efe2d8266d6045692ee05bd0f8cf28dd7c116b111c460b3f",
+        "242474c45efe5ea46ae63769bc490b861a77b84b8ed18de0f71ceb6a0bcd5e36",
+        "e57255679d8544a2344c8c8c5734e26e58554df50fceda09cb84aa816286de99",
+        "8b8d4c8bf7a8e41397dd10fb7697a6a7ead5599e3d028b040270927ec5319c5d",
+        "236bc9df63597a78b0930cd194f123fbe25e5142a9cee1bceb191e2973576b46",
+        "97dbd41793c53cd81fb888035e1ef1e79946afd5ccd1298fb32c259a809604f9",
+        "b99b7a7dab49427447939accccf18bee0f6d246bbf7ac305a465056c8197801e"
+      ],
+      "guard_sha256": "477ba30679348af90ec9a7b17e0f1d81bfbddbc0dec45d2e4afc353b88cceb1e",
+      "seed": 2394921053,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s4096-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "0c556f676cc9426a3dbe1a7c520d6be68558746106ac332d9d97b11da86e98cd"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s4096-n64-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              4096,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "cb93373b51bdee26b1c5c45c3e705250d94d4269292673b816c4c765f653c7b5",
+      "latency_us": 240619.40433333334,
+      "samples": 15,
+      "latency_samples_us": [
+        240540.513,
+        240576.25999999998,
+        240596.002,
+        240552.346,
+        240659.256,
+        240657.271,
+        240688.187,
+        240609.736,
+        240606.75699999998,
+        240604.114,
+        240584.175,
+        240644.52800000002,
+        240592.87399999998,
+        240630.818,
+        240748.228
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "565138afbdf68842d327fbf1278f22383e7e240a3bcddf3835cb693c3246705b",
+        "292d80524642d54ecd305653341665705229a8ffa6eaf895743b8d05f06e06d6",
+        "8d59dd81576c04bf4f82cbf40403646524f9ee4e7a4e2f7495f9e08880e86445",
+        "03e1b9fde69cc1bef6591c64cb05722b2c648aed352b7b98f1aeee56595e87e1",
+        "deaade332390d7806d4a36885bd45b768e201ff8da458a51319ce7c7430db018",
+        "e42171f214319811a228dc0a9aa5f67af51d39719bbeb8a445164d456e9844fe",
+        "28d6524d68fbd30e3d64b2e7ac873b0ef7d77c9971ce251680f30e6f1fab7dd6",
+        "045ccc561f6f21addfa17f4d990725e8ee4efb64b3b500284df8105ba61f4311",
+        "a95f6c18dea1d955bdf925aa4b466afe44d964d1b4504ce1c1c0bb147fd19835",
+        "fcec388a29f71bc371bc8df281c3d149e04d11098762742589c903dd955a52d1",
+        "994dc38c11f7a6e8d5906983ecf46a15bd494856ad641f8382ef050a01fe977f",
+        "ff3a04980f5e2b8dafcd545da3f62888d8fbbb9a30fe44768c232bdc95aefb1a",
+        "83f79197ee3fbfb66d8eda9a0eeefe5d8163477720df7c2b14e9515505e1c439",
+        "75e26e69fed4f9b76858cc5f78e7de10dd53938d48a028a94951017f5af09920",
+        "5e20c3ea833e16d0422b3f45e8644fc0325da0724854da65f90c006edc8389f2"
+      ],
+      "guard_sha256": "48eba781b37dedd593f477d9e053c3a9dd0ddf5cc5b6baee5aa322e6d1bbc56e",
+      "seed": 1461349955,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s4096-n64-h96-float32-float32.tar.gz",
+      "portable_sha256": "a97ba9516fe2fa7cd004522978171f463a61fbf48cd5049edb0ad3f018df504e"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s65536-n128-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              65536,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "fae4c3b2bcb0119b4f4e7d194a558b12f3be858a37cced73549a938f146bf9fe",
+      "latency_us": 3829821.841266667,
+      "samples": 15,
+      "latency_samples_us": [
+        3830216.0130000003,
+        3829835.179,
+        3829832.798,
+        3829886.372,
+        3829666.847,
+        3830040.626,
+        3829353.994,
+        3830154.752,
+        3829607.216,
+        3829472.426,
+        3829684.395,
+        3829856.022,
+        3829582.686,
+        3830484.86,
+        3829653.4329999997
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "abb50ddabfa4230974c4ddbd7713f485458158c1719c736f3af1464e2a76337c",
+        "9ed2f53b1d78967f1ac2809b0b937d7f8cd8dc325bcdfadffb7d13dfaad05d1a",
+        "79d7ff6feaf55a5894a2962b3c9bc4f9cf25da96ae16cac11898aabca4adbbd3",
+        "643340a2a8d21c105bf91251dbcdf11b5c1e1d7ff114f0eb21d3e9176d9fdc99",
+        "71e9297a34ba66f89f7200c006fc85b592ed66a03fba914cae17fd9ce69d0767",
+        "d461a8e5caa0e2fa558ec1026423eff2d705987be2a6ccfe2b02855f056fa6ba",
+        "5d925231ac1e9b729271b618f3af5a87e2444668c0be35e86fd18f090d4d3ab2",
+        "38a351fb8737cb3b843444c7e036c1bfdc16b3fbb94f00c4cdd85036e59160df",
+        "5ceddd41f5adc869b06dcef5eaf577a861455b69100163f9f3615a2e18805e59",
+        "0b35e61c3480bb97c848ddda1a7016f76e3d0c0a997b396482f70c34de32052b",
+        "dfaac97448569db0863b006f8acd74dbbd9f4d545487ddf9b365860d312f6a36",
+        "66d2bbdcd0b786da469945f8646eed9f2b20a239e14f0502122bb791d1a2583a",
+        "291e7951320a0c757958648eccea6a09e8e651933a6decf182af6080e16b9161",
+        "db4eb6045b1ebbbced566d7cc35dabe20d0d69d20dd1afae62680d003b933dff",
+        "31828ce807264f29acaa4ea71a2ffb29afc35bd99bddd6cc0c382c8713cb6a10"
+      ],
+      "guard_sha256": "8a73d47ddb3d7931181c294ea6ee4c6edb9bcee9a79aa3718e57f8337f582da7",
+      "seed": 54915073,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s65536-n128-h96-float32-float32.tar.gz",
+      "portable_sha256": "1f8f59c730b3a4fc22f36340b6e878ffade7b35ea813bd3211d230a0df9d8da3"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s8192-n128-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              8192,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "c3fd3f32df0a266e940039c92f71ee3fa81880792fec2f6b236eba4ecee909b7",
+      "latency_us": 480795.254,
+      "samples": 15,
+      "latency_samples_us": [
+        480765.832,
+        480781.14,
+        480889.66900000005,
+        480658.63899999997,
+        480880.925,
+        480834.967,
+        480697.33,
+        480778.433,
+        480740.53500000003,
+        480892.491,
+        480792.057,
+        480689.643,
+        480775.667,
+        480919.461,
+        480832.021
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "56d0d2535fc06d4712cfd1e0c5eb2af1464943883f37f70c67cbb842e47a16c0",
+        "6242c8b313aae18ab12c91a6074927562959835b15b7d7036f4db34ab3bc8ee9",
+        "ca06acba27c1427501d34a57bd46f959c9c277c53d62e827f9731b7b07c227ea",
+        "64b0adc0b5ee327b54775d25150e123b809f06eaf7b8a3abb02917d36be9ed20",
+        "7f90c04cfa74dff15cfbc0545aa01915b6f3e18db23b691f3b156ff7dbd81674",
+        "a02837fc747c421cb3256dab7d19f71af6a54e2b6fa863a6c7ee26c588a625dc",
+        "f0b7b1b84eabfd8f78f8e3df90e216e7c2aaf2c5dbb7f46775c34ed0d4fa5bea",
+        "76f8e9f89d755bc9005292cc24d0e6e095909f5391f17e7808ea0fd60a53a283",
+        "ae1c1e2ac1f2e785028e454330c70b6d957d6e247475f38aee4264cb9baade6c",
+        "ec3434a2f676f5100c5293200816a2b5cfa0b711e99fa6170d7c9dc21da62fd4",
+        "df7475dc6f2c38c219b36544460013412228f7d563e74f703ba95cca459ddb18",
+        "e9c3af62992e5e6e1d4826e26cc95416386dbaf75e78e7cb0040bee4896a06a4",
+        "f3740712f2e3da9480d53eea27c43062b0e5bbb38353b6fcfb2c47f1b2a0f0ea",
+        "8c0ce1912da511e987c5277375b719a3129871ded307260443669f21db5951db",
+        "f2315a3c95e42a9d939b26f342f7474ebce2774eddd511965af13376a3729f14"
+      ],
+      "guard_sha256": "8ea0a6884cfee97dbafd6f3e4aa23c661de7fe1d1e11b96d6148a0039f290963",
+      "seed": 231286784,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s8192-n128-h96-float32-float32.tar.gz",
+      "portable_sha256": "c837b4ea7bd60b546bf166229d130f67f7f415b775a8ce14bb3e870d1b0be4aa"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s8192-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              8192,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "2b636c2a4bc317f7062c4f19fc12da3da7685b719a98a60c282a06d282fc9b97",
+      "latency_us": 335546.0776,
+      "samples": 15,
+      "latency_samples_us": [
+        335653.173,
+        335420.907,
+        335518.054,
+        335670.778,
+        335540.69299999997,
+        335556.639,
+        335508.52900000004,
+        335500.227,
+        335587.924,
+        335467.674,
+        335596.536,
+        335547.828,
+        335565.509,
+        335553.373,
+        335503.31999999995
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "6a9fad3b7bddd3e04b1e22a811ada2d0308de5f9f9c04930fb27b54e0be37d5d",
+        "fb0eb3f0cfe57e494cc0d87aa09d4c4552002b3d6860287221c102ac572d9df2",
+        "8ddfc1805b89b3ba997b0271e2084a74c758c84d1ee04eaa9030cdb952518133",
+        "5e5a36fa504f737db96df0ff066a8a4149708bdab2fcdd1e1432434a99882994",
+        "922e06e7cfda2d4a96afa67a6daacd0a3471b43ba9df36dc71723514c235323d",
+        "5cd464b51d72c7eb16a9bf32423609964ac63cfcdeb6c9fa1123504430b844fd",
+        "f008a1b35395282136455b423917da4bd906baea7988d319b9a45c705a669f09",
+        "402e67f13bebe285981a02670e7ed04684d19634e1a9bcab8050192fb64d18c8",
+        "6209271a64d01a4217c961378a18e490743eed89bccba2eb79be6aeed59a141b",
+        "26ec3b3ad72fe54e50df522f59da3ccc2297eec10b593a2a80a598feb9a32d67",
+        "51fea5d733656fa0bbcd2bdcb41f287942ba8b2b18f2b17edeef053de9108518",
+        "8565811ed9a48166a22e5bdcc1a83302d17b1d10623498b6c3723f82ebb574e2",
+        "e8f773afa3b9e19c5c7feff5d40c57a090bf5f5366b2d94f7aa89513ddabb156",
+        "2c6783b12edbbf5d0da186bd2a54adce2373dcc2654159e89ca534f7b61c5fa2",
+        "074c338ab79e07173fa35ac4e63d6e0548a185254e8b0024f0216aa021f13541"
+      ],
+      "guard_sha256": "0cdb6efbaff20e07c0f4b63fb3ad22d9f66bc4df85be49f40b6109bb41487e5e",
+      "seed": 3395570306,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s8192-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "ccaac93bd64f33ac1d52c772f8643634f96f70b9f45ca3de97f0cef51ecb9471"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "aligned-s8192-n64-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              8192,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "f6412e2d63052e60cbc14922a414e701a9814f8ba14ff62461d961071d6515f4",
+      "latency_us": 302552.86093333334,
+      "samples": 15,
+      "latency_samples_us": [
+        302593.91799999995,
+        302438.79299999995,
+        302540.512,
+        302572.672,
+        302555.538,
+        302561.54400000005,
+        302561.632,
+        302563.195,
+        302544.494,
+        302481.889,
+        302540.48,
+        302595.29400000005,
+        302538.84699999995,
+        302603.577,
+        302600.529
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "7819c4a70925d20804a89b192ca65f046d7d4d0d39c1ca84540f5590bbee5dbf",
+        "87b8f8734c9c51b40d353e84ff8dab62c12de95eddff65f7011d7acb4b193b5c",
+        "97b80b685e69bd8df6b03bd6371eed0c70c0fd33dfe860e18141c4e7951fbb98",
+        "c256872a1fc1a57facd72e54b62c818c47fa7c39c751422f67bf9e211ba5b236",
+        "c12f7747ce6bdd270e3469e0090e1a91f495ad50f4f3b2b1751b93514dde09ad",
+        "e98ad8b427fc4b6172babb30eb6b8a28110a1729707d75fdfe8f655ff38ccb23",
+        "6f53514853b666eab20cec8e92bf5830df5a9cd50a192187e44cd489034acd7f",
+        "d2a3d231ae0e8b07f2d230fc0fe8edfb8fb5f50bb24b1ef2743dff6f900807ef",
+        "c6b7b5749dbaced8b630d95182badce99ee7ea86573c4b1a3ec2d69ab114ad3f",
+        "80ca426ba4884ea14b979d48ca12868e4a46d8e4beb33f14d031efa6cc7736b3",
+        "994bc47dc5cc240d7b2723347f08957e5460e95c0bb62519da2113a4549259c2",
+        "cb5374c3e55b88d3ee8ed6bf0cf88a6ba639e652b1465168753c792eb6e42519",
+        "ce02f33a242482e6a88bba37e087eba990d39d2963ae9c923fb4558531e80b30",
+        "17c66971f456219de746f472bbddee66cfacf46abcc2e102d3c6b6a22c5a317f",
+        "a525b220a3c54380d14912b0405d6279efec1f8abc9a32410ac09b4ee73bbd0f"
+      ],
+      "guard_sha256": "ccb34a4b8c72ab7abb7fad413a09476fbe09f442847c7981488552c6714fbdc2",
+      "seed": 3492606640,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.62939453125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "aligned-s8192-n64-h12-float32-float32.tar.gz",
+      "portable_sha256": "00a194e6015ba49d44731027a70ab3d381006c992a200fc83e6d5deb1e626261"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s1-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              1,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              1,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              1,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              1,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              1,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              1,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "f7f4c59d23469aefd6bb14b7aed0f47ed761467714431896380cc4eb46772f18",
+      "latency_us": 44.98813333333333,
+      "samples": 15,
+      "latency_samples_us": [
+        45.414,
+        44.262,
+        46.108999999999995,
+        46.689,
+        46.363,
+        43.192,
+        43.992999999999995,
+        43.725,
+        46.108000000000004,
+        44.585,
+        44.307,
+        43.627,
+        44.899,
+        46.366,
+        45.183
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "25cb8c4a7a5ac91be5aefc7808de8e8ef116fb93f14727847255edfc0491fcae",
+        "b29622634ca4eb559c0fe74e54b5efd1d4e1e139f624d34c15fccc39f3606249",
+        "db364fe2ee9a0bc1ab3eaca481aeb93e7c500604c1625545e48e42a9a156534f",
+        "a76223f95d542db2d85e6461c16540f2a7a89cfdd384519cb508b2d3473f5593",
+        "5ccc1691cb564b739cf607e5f322358d03bfbf04b0ccad2e8908efa4e1a9f0cf",
+        "18c1377b5a193092464c81c2a918e52832a2eb2b449f482e96d9f0b8f8203a55",
+        "57aab7e04845bc2bb1de91f6b5deb1ecb722bf9471c3183b1fa9feb9987425b2",
+        "73e332141e93c24a52985e2dc954ce8fbc3e80b6123d537f57fc804e8980ab48",
+        "94aebb09905ddbb00e2d2d577b3e7dbf3a998d31a04319f3bf2d813226a8d983",
+        "843c22b5a5b5ec379a85fbf111e86910166ac292659b8cf2374e6a9c95ff4807",
+        "bbf97b4427c7f8d1148a24563f0c9e4f835a596d27bce3f6da3e65ff0e80ac79",
+        "cd83386e453c294e9ff12ea31a84a03a0bd8313a414f0ad6ec1138aa3925d690",
+        "062cc574425e6874ffd856919aea5cdbcd7374767d7714ca30a37fe614df4dcb",
+        "47bd48f0043062fa68279ae3ab9b3c2e342d0ee21735a3c344f30ad420828acf",
+        "4dbd3a5542b14d44396b373cf3aebd95da72bafab364590a3913a39ee52e7428"
+      ],
+      "guard_sha256": "de884c46a7e1168003122d79f023ce146678d3cc3954cc4bed479cf7d45f72b9",
+      "seed": 116706990,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 0.0,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s1-float32-float32.tar.gz",
+      "portable_sha256": "35d19695462cd7369cbf82c5490aff684a7bd25491466ae118324fa446dd7e90"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s127-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              127,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              127,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              127,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              127,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              127,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              127,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "de682c918bd0ab71461e2a5c32c81831c0a11bcebbb274897e4c37f463a50084",
+      "latency_us": 4062.0081333333333,
+      "samples": 15,
+      "latency_samples_us": [
+        4061.172,
+        4063.923,
+        4056.42,
+        4068.732,
+        4063.859,
+        4058.8189999999995,
+        4070.968,
+        4060.994,
+        4068.271,
+        4054.348,
+        4058.497,
+        4060.1900000000005,
+        4059.5109999999995,
+        4064.0159999999996,
+        4060.402
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "5dbd5d2f8efc45d2215239f050f71c71f8bdeace3edcfcc3584ac8f67fc50881",
+        "7dbd4a26cc271eaec4a7938bb88232a5d6bc956202df4a03bf15da0ab56e9432",
+        "cd17db9b65d4576f5b43df6d1a19b6b0f79587dae7a77de6fbdd7bf436bcc284",
+        "b5870dbd239d5476ff27a85d346920550cff540de57d946bb9d40fae70883a32",
+        "368a93a121cb8ffb299efc2ed37f45efe521b72ab468d1faac396833faea5ccc",
+        "c2ca3826d5709c49a09adae1f356dc489e3dc487ab815c230a5a13c28049ee2e",
+        "f8e723edc527b13c91cfa6734f83a5106608f2293849440edbf8ceb4749bea9c",
+        "b50928972a9700770f899b307c8a3dc9d698f82ae0f84ceed4bc13fb00335e1d",
+        "2d651b82860afdf7f9f24e5fbc57457e09c3e8d19a417e35127a5d2273d66337",
+        "de060d779e49da2dda28c09b411b9a08871ea4726bad12774551c16e8033b4c4",
+        "16e91600954bfbb90f39b2dfaf5ee9a20f87a38b16d06cbafa297fd5ec0fe651",
+        "e62c2dd80617d2da4642886796f8f3f608d2a9d4ecd4d7315992310cda645fa7",
+        "0a02ec448fcf7d91aeebef6d7075f940edc56fb6f540c021eedb129e3b48d087",
+        "47c674de9207a3213c44da0452be1a29556ef27a7a6166e2cddb5e0c026a562f",
+        "d48ffd647a3cc6a7b2ac416fca41488c72ea694bd663d7b84fb88c35a37821df"
+      ],
+      "guard_sha256": "38e5abad70f1db1c8224a62cb378b61e45d10a5bcf05da3058202901ad26175b",
+      "seed": 1940834885,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.4901161193847656e-08,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s127-float32-float32.tar.gz",
+      "portable_sha256": "0571f1f2352d5988bfb9066afbfad85000c71d985e8f608f42ff0c878d958051"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s128-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              128,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "867a66663b2606db5c407b7d315eca4b078de1967554bb9c278a435f8bc701b1",
+      "latency_us": 4108.7322,
+      "samples": 15,
+      "latency_samples_us": [
+        4104.4710000000005,
+        4114.929,
+        4100.692999999999,
+        4104.618,
+        4107.652,
+        4114.8769999999995,
+        4114.3679999999995,
+        4104.797,
+        4117.171,
+        4110.9130000000005,
+        4104.831,
+        4102.536,
+        4104.344,
+        4116.389,
+        4108.393999999999
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "de56d3a3101fe02e67725b9c2ac981852084bfbdaaa6e5147d4703f2b31159f5",
+        "08954619e76f918a639646716badddaf3b86c2d62606111fe6eec446ce7ec695",
+        "d3af5463ae08a4e2aa48b046c3362864b3918dd5cf5edd531831b9a72e7ade14",
+        "c5a7262388d09652f899f1bee595601c40201487bd9ddec8ac51acf9110da82a",
+        "ce5e5c84cd617509e1f4c4804b6eff10cce6c4e64978f3dd717200cf822d2a16",
+        "afdba606cde373064c45ff3605b4563fa78d84b3b96fb5f4bdb61d34396626b7",
+        "6945c463e194b3b91f23246c4d736213f0207b0a5c8f0088433428db15db3aab",
+        "941db3534d69ccdd95a6fe3c6bdafbf4848c96ba690f2f8f4614a3932d451a81",
+        "97a9082c8a0c1a84494a5ea573b09a80341df1bab437e563f089a492eb854b66",
+        "65a63eda6571ac818d469f958032b4daebe5815e0ce976aa1496093f012ddc31",
+        "50b8ed961dbc1fbb248812ba182c9edcd1829d754809b46c807f87246c745031",
+        "d294684ba3421fdd40add773366b3fe2d4cb365473cc3db7ed86a2162ec51a37",
+        "3f5d7ee42089bd2b0d0e5b908f214eeae44bf4b2469dd640922c45a72f3d736f",
+        "7f4b773483002d08f00afb08eef5791dc34200951eed3d869a316c774269595d",
+        "bd03e0562d669c8b1196b13cbe4f2fd1319abac59bc7f527cecd9bcb69516f6f"
+      ],
+      "guard_sha256": "c2737dcb72169ea9a756866a0b1030e4a844d1434b6c284e2691b657dc5f95e8",
+      "seed": 1709999364,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 2.9802322387695312e-08,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s128-float32-float32.tar.gz",
+      "portable_sha256": "6a5a632edb232db2e1e8eddd8b4bfac676fac74a31d3269e01f6e981bb5fa8c9"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s129-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              129,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              129,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              129,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              129,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              129,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              129,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "2d8ee4aa481dae8030329bce9d03d8048c3854f180cf18bfc9011f6a29e5fa52",
+      "latency_us": 4134.590666666666,
+      "samples": 15,
+      "latency_samples_us": [
+        4139.272,
+        4138.319,
+        4125.706,
+        4140.789,
+        4136.728,
+        4124.6720000000005,
+        4145.416,
+        4133.209,
+        4128.859,
+        4130.915,
+        4141.522,
+        4126.732,
+        4128.129999999999,
+        4142.472,
+        4136.119
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "46a1c82a7d9f4b966714dabd86698c4d137307bf9f4e3e5e86aa0f22b86059f4",
+        "425c2f05ffa6647860b620c0743fe40a7345e486d006b516bed632c1a503149d",
+        "60fdb6fec74478f2e5c2f5820bf27563eeccf32508de994077a42262f145ee01",
+        "a90b35c17396e3a001f9cc0eeecd17227ce483f427f7c19c2b3284d4dd89c347",
+        "f2b2c43ddfb9aefbc9ee9677d5c094f16f35d2c22fe64f52cd86e2bb338cb4be",
+        "41aaea80bda1f5c8b990f81a78eae593cb8566ba34b088bc80083d84fd3776c7",
+        "3d866ea4d84750217e0f4c6a56b0e619bea5c6694d7ce951df9124df62f054e7",
+        "1b63d39693cc8dc14e6d8b608785948ed4ef13864dbe6bf63183ad578e245499",
+        "7865b90e3e2079e9a2b7929d2508456ac48ca408d8f60bdd65112fd026528c78",
+        "a4495818a057da34755e27cdf193f062e93c65a1f88b3efa3314969229038051",
+        "c6e48a40577bb125812bf6682ced4dad5a20acbe8a6761cfe4d55ce27f69362f",
+        "709996fba86f374bdc1aeb89c6e448e061461011599ca516288af222ae82c6a9",
+        "178c2da52ef47e94dab2c034929f59fc1d7c107fceb5ef796f1d5c2c056609cb",
+        "0dc76af5d771eaade7ed22ba67d17192f79ddeb335675fc83387e7c9e9268dba",
+        "73f9bf92c307f24a41dcf5c97769939313209e40dfeb4ebfb1fcaf2d3e35bff4"
+      ],
+      "guard_sha256": "eb5a96ff026efd83925b73a20455e2ccf9517b41d38a01de3d1b81256196aa65",
+      "seed": 3612221979,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 4.76837158203125e-07,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s129-float32-float32.tar.gz",
+      "portable_sha256": "5a656c95ebe4d5eb6ad429c54f61450bda5b34ef457f2016f4e3cc47c8a7f9e3"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s31-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              31,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              31,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              31,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              31,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              31,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              31,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "e16b64a6e4903093747e662eab57bf61fb04fba744b82b6b116fd767a8ca4549",
+      "latency_us": 1003.2338000000001,
+      "samples": 15,
+      "latency_samples_us": [
+        1000.896,
+        1003.137,
+        1001.8560000000001,
+        1003.5730000000001,
+        1003.352,
+        1004.8729999999999,
+        1002.584,
+        1003.555,
+        1000.229,
+        1007.161,
+        1007.563,
+        1002.0409999999999,
+        1000.8600000000001,
+        1003.1159999999999,
+        1003.711
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "1f05dbb0f535526005bea653113556ecaec9f8141b3f155821b746333b23a582",
+        "b7fe8ea87913f9cfad1d5dcb8e0fcb32fa3cde8d9f7093a962971469b0df2b9a",
+        "435dfd570afbb3097106f3cf52475ec897760117ba4aa312dabc6342015535e3",
+        "615466c7816d043b3412dc90ddb40bbbdc8330b8bcf4ad6cd8e8627464004416",
+        "1fefc86a05da148783d916b93d0ec1fe55f0cd5724fa98e6cee91a542b295ef7",
+        "3a1140032ecee3a12c35d3d072fe2598b370ffe12d5e6ae9e146339d0c6b8852",
+        "691f8a2ea8a6c15bb329a66e553b15b5947c114c4c7c88fd361e6d790cc64e44",
+        "b3c0c03bcae1793ed988efaa5e73cd3cbb4cb1e1a268b4767da387664a0ddd48",
+        "0f081c9fc8629e15511fb00901e13fea5f3ee510b746b8f3fd1a87dc6b722272",
+        "26858bb6df45005034364e114cefc5c61552c59ac1a7de48e9d1846d37955888",
+        "60069170e0784cccb29cfaeeabab995f4e049c7cde4153880cec3a79c1d3a948",
+        "95ad2e185df215978ba2a56c300e1c6f8f3a663eca66a0d19c4684f7cce7cd56",
+        "ebfef69408c2bf4bb7347c8dfeb8cd45bb86aa2fb0c11da505668507442d48c5",
+        "355c05eb8a276aa4a85b036c54b80b80e13fa6772c48ac669beea8752d642068",
+        "f62a4c015bc885f623dc124d863e0c9acb9e3e382096f0fd6975acb20c755240"
+      ],
+      "guard_sha256": "939b144e46afef629379d209bb080ef6f2796b76d15faed2eba6556892dc28e6",
+      "seed": 3274098331,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.725290298461914e-09,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s31-float32-float32.tar.gz",
+      "portable_sha256": "9765336858125e57dd2defe99c822cbe0ee6e65de7b01dcbb8998b8695eee5de"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s32-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              32,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              32,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              32,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              32,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              32,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              32,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "aa5c5ee5e903e0cc0fb3953cb38cbcf3cf4ce128d3e2f54b89aa6e07a4014ecb",
+      "latency_us": 1037.3968666666667,
+      "samples": 15,
+      "latency_samples_us": [
+        1034.9379999999999,
+        1038.353,
+        1039.721,
+        1034.3899999999999,
+        1039.392,
+        1036.016,
+        1036.25,
+        1035.082,
+        1034.1299999999999,
+        1042.588,
+        1036.604,
+        1040.052,
+        1039.865,
+        1035.043,
+        1038.529
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "2a9ce74956c882dd9cc857a70e2709dda18730834dffb8a3c09097f2c60d6d85",
+        "33304e32f26fd02044412000c6f3b50db3a39881af01e14dea33886c97096d56",
+        "3e18860ce8434ac54e0b6e46c28fc6663c515cb2e94399a14544298dc3bf5fe6",
+        "af4177a23c5f87fde9f101e6dfffe3851ddfef5088698bc96091e41eb0fa3791",
+        "5c49432ca6688c46e9f9a8323f9f71c45794b02ffddaf5f63c5c83e2cd3cacac",
+        "5d582d41e3c378a3fdd32bb31defc0b10484dc00bde8423289229ab23767e5ba",
+        "1621989bf153ae943a4efeabd5d8df8b1be8527d1b90c5ec261e198406a69059",
+        "c7336d49615ed544cff2e7fb207cf746ae3d29935211566837fd0b5a06f455c2",
+        "ab222aec0c6cf9f76ff8959ef68766d01cb1ad66cb2e7f3bb04efb5091514213",
+        "6650a83b5176546d8e18d9e8e91daea341305cea8179d19fc5ea3daeb5a5d12e",
+        "44ff0f594ffe5f8300b7386c603e6b0657e3bc2c1223398ead76e77874108bfd",
+        "693e8b1ac899edaa7955ee5977946bf8825b484fc4339accd75bb9c0394e3d06",
+        "42ac6feb2795a099116f86e7d2e906a3f89c0ff16ba550320a27fab83fedeeac",
+        "f4b17ffba26412c4f8ad9f8f627fb58f8381c56538c20e9b9ed7d1e950d35991",
+        "279b31204c15dd08481797b0d001c0cc068881468e5929cc486f34eb1a761fc5"
+      ],
+      "guard_sha256": "f2c58f612ff224d3ab7730ce227c985c9598e6482636afadc2003873744b321e",
+      "seed": 4075799546,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.862645149230957e-09,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s32-float32-float32.tar.gz",
+      "portable_sha256": "d39adb787b904342d690f17290b32a0f423f657bc637144e874c188547239b5d"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s33-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              33,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              33,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              33,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              33,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              33,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              33,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "0e1d328c9c32558ef52d64d47bf5f19f4b08531d7bc6ff840a320144f99829e1",
+      "latency_us": 1070.9812,
+      "samples": 15,
+      "latency_samples_us": [
+        1071.336,
+        1073.572,
+        1066.554,
+        1070.232,
+        1067.5140000000001,
+        1065.662,
+        1074.556,
+        1066.9859999999999,
+        1070.3210000000001,
+        1076.658,
+        1068.999,
+        1076.9180000000001,
+        1071.142,
+        1069.283,
+        1074.9850000000001
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "d15b263297ca88fdfd7add197ea3ac0219059f4731d1ed2061b4fbc96bf8ee98",
+        "11faf1cc52ec24745ac3b004477456fea744f7e8af3b56fb97be514cb04da7ec",
+        "17fa8f923fd80dbca4c57de3580d4e208fc62dabdf8678a66f492450711e1e91",
+        "73b91a4bf21144c5d9285c080ea42a96f2edaea6832789e51dde22726fdc97e2",
+        "44b8d22d6969605e52f88594c6b73e604874c27570297073c04b606e6b7cf24c",
+        "68c939c19902c69ad9f379d4b8a5cda2a378011da0fca39dee04f37d13c903b7",
+        "12016d0822604f80c79b926f283ef355c544bd59556e914b05662284e038e26b",
+        "abd2597e3da897e77602b5ed2b63baf64d159858a7011383166eb098429182d7",
+        "b28704a9be4aadde6cc489fa4d007ebdae644b3ac36fabb00dcb1eac2f8884e6",
+        "2f733a52bdd7781d7e1b04302944ee7668978f51eeb10dd5e2afa973459d8733",
+        "58d768112db73adeaa7f075183bf17380fdb2f5948fb3a96fdd24a5303bc2921",
+        "d92c48f5579c9a784d7b234373f9bfbe5e37b56058fb1e4f92b4143fddb18e7f",
+        "c7f364d12fb5bf7226000c895cebaa08ae6399caa70931e7426450fd3e7668c2",
+        "49a75836d16b05e16fcb7f04aad7ce8f08fd3c00788bd8636245259ef68c3c1c",
+        "e68151cbda3df0aa378926895d01d3c07dc2cd00816afc293e20bb463f393cac"
+      ],
+      "guard_sha256": "0444ab90abc0af7b850b8d78edb9b43729a6b47e648534ac1312abdb4ba91dd1",
+      "seed": 3332936064,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.9073486328125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s33-float32-float32.tar.gz",
+      "portable_sha256": "cc3a09c4f2df49c358a374bc161b4999245e90006664fd7aff6f2f6b65f83afc"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s63-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              63,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              63,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              63,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              63,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              63,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              63,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "33f12bd7ba6ea5a79b38303e94735c2999bd2efac22d7651aa6e4759947d7132",
+      "latency_us": 2019.9116,
+      "samples": 15,
+      "latency_samples_us": [
+        2021.6599999999999,
+        2017.5649999999998,
+        2019.4260000000002,
+        2027.143,
+        2017.8590000000002,
+        2019.5500000000002,
+        2018.7560000000003,
+        2020.9109999999998,
+        2018.4199999999998,
+        2017.595,
+        2025.772,
+        2018.294,
+        2016.1039999999998,
+        2018.261,
+        2021.3580000000002
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "be2185dccfa47c27ce4e546a990b730603c97a3fc51ac3f1fd595a8dca953043",
+        "35a554e0604c217ee365648cb90d057bc123d66298aabb52262724256347fb58",
+        "34262b871dfe8f45c90f1ad92d71ed424e654bb55fe623234e45748b7c6aaa93",
+        "3fa153d31675d8130d1f3e170e3cc4ddcaac0912c2e1e838e95bf07ba9e8ed29",
+        "c5ac36877cd5614eb1006cd678afdb8c4aef2d72c6d3c6576e5ea4f8f05a0d7a",
+        "4c4c214dfc30a1757d0683fee8870dae11527d71eaeac6f54cde922ba0e687de",
+        "e6500f1b8a091c7f78544fe54ed731a556893be0c7d3de878b43e41a800b85a3",
+        "f2901bc1b8fe1d29a425eb34b77a6f077e176a591df531af5d5760826b50b147",
+        "65cc603fb740415a82bbabf10a359316b81da499f72badb9232492b8d0d40649",
+        "80cfde21d5831029ef9cd6028a74606ba71d9a93f5b23066250ac0ea5b17fd45",
+        "d348af709e27d65e26d953db0ab82e91502cb78102199e22cdedb9cf5eb4e0d1",
+        "735948765145b2e14138d654ed824dc8ba404938cdde093bf933fa54664a1909",
+        "b8e12c114e2723cf5efc971544215ceb1e1913fdb557cf95d3047bf8f7af191f",
+        "fcae3f76ca64273788149d5a236b998456706e42fa4f64d9caacf248c2ffb9f9",
+        "fbd1e80a7afcd75cc4320bb61153b60ae0a5bc5af2d3e551ccb78bb6f19d16c6"
+      ],
+      "guard_sha256": "5fd0cada13ad116d02112c45db6e9bb1ae05252273bf8c848db8621e1bbb1d1c",
+      "seed": 2962826917,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.450580596923828e-09,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s63-float32-float32.tar.gz",
+      "portable_sha256": "cc973800fd812cd7478186cfa7b6e82f285e125f0e023d973bf7b9fbcbeaaedf"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s64-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              64,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              64,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              64,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              64,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              64,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              64,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "83b2429e35ec31ae2c1a29f94db95229008a9435f9d51caa7d11c44954ed81b3",
+      "latency_us": 2060.7913999999996,
+      "samples": 15,
+      "latency_samples_us": [
+        2060.63,
+        2060.094,
+        2062.469,
+        2062.3239999999996,
+        2058.7270000000003,
+        2057.945,
+        2059.66,
+        2063.576,
+        2065.28,
+        2057.343,
+        2059.582,
+        2064.348,
+        2054.198,
+        2065.721,
+        2059.974
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "bf9bded962c774af4ffeba09169f2e79e9126d4703a03d0ccdbc618e1b6ed003",
+        "70605effcba0ed4addef9039ae41f34a4292fea9f79718218dfd1caba9281595",
+        "050d434d16e941c50863b4db95b6180de63628e8528d05bd9fba3f7140a74f72",
+        "9dbc0c73931bca1a4c52de8f5f491d707910400f3298c5102c6f4ff0d353bc34",
+        "6814c591a3d95b007363bf730bc681826b809a2a2a55f3fd97b8a8c2dbc4e7f5",
+        "4d774736fa2e5f8a638531bfdaa0978270b454142a87cdb3574ae642c1520c95",
+        "b07cf8351bd894b22a6a3833b8349ce3e13ef1ed7d212138d03b21e1c07d2305",
+        "e2cf663dc087f47e53e66c7131551c1f7fb4fb99fdf660aa671fd9e9256df5a8",
+        "6bae4a3bd6eb4851a5317cb275a25001ef29e8a42e9e1eedf7128fedbc49470f",
+        "fd02fa28267e88f0a4a645ca0bf289b922b46cf298d90f3903b2c1a089cba750",
+        "99fa25429f725afe4bb5ef08ac855d7e2443bc94606c53d5b1a1d1a8223771df",
+        "95f345ea17799fe0f0344baec862454d60b7b2b5a11d2693ef178f14a894ac25",
+        "e4c56dc6025d394ff3f5925c3b7acfe0708d3d62418954f385d1bdb837b21e67",
+        "d694d0dacf2d4d49902ae7874df01d2be1e1dab59d7209ec0092239853ee4e1d",
+        "de76aee088697df63414773523192ce0056e1cc63ca8fdbe88ab7a522c4c74eb"
+      ],
+      "guard_sha256": "54187c3a552a89f887a915f775d6156f3cb9ce8d76b40fd432532e70caf6ef56",
+      "seed": 1003441072,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 9.5367431640625e-07,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s64-float32-float32.tar.gz",
+      "portable_sha256": "6748a0fe1208f937e7886507ee13c347c626d0065105736d1966d8020ce616c6"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "boundary-s65-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              65,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              65,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              65,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              65,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              65,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              65,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "e466894072e953850aa5a2607c19ba672622009d43241381789fdf2b3c3f602a",
+      "latency_us": 2092.4824666666664,
+      "samples": 15,
+      "latency_samples_us": [
+        2094.7079999999996,
+        2098.04,
+        2090.6349999999998,
+        2092.896,
+        2089.188,
+        2092.484,
+        2093.19,
+        2092.48,
+        2092.215,
+        2084.797,
+        2094.525,
+        2091.383,
+        2093.229,
+        2095.626,
+        2091.841
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "59cdbb181c794bc173d09ae9dadfafd80dd7e826ed07c2c41970ec9430ef067b",
+        "e99ae1d9b2622229961502432fe6d07f5e005470c276e8de2de5bd05705dc2f9",
+        "20fdab02738a36ef733a82822f65a62b4fda7e4ee6c77b56354186e735dc660e",
+        "8d6a150360485272f436871c0ae6102e6685354ed555340386858d233cd04ce0",
+        "c2ff326ffffd535150568b6b8eed0f35ef069c29f67bf4d94b0e7e3a25faa9d9",
+        "c4b71595d9f598c5b0bded1ca6948ff7be22769b50a1c8e55584551efdbff86f",
+        "1d5cb360b8ea978de4043ca92b4fdad13c25e2cad11b92069a232ad48ad3c9ed",
+        "70e5e05974bf51fe155410b2a97d317433ee339a1561fee958a3ff125e26fe50",
+        "dc5770f2afc6c1f8ca8d78f5a74bcea4f3bb65446626fc35dccee35ff60c68cc",
+        "26a8301f044020dd676c8dac7859d1dd7e7f428a1cca450d4f6b4e80ab30c0db",
+        "ede2fbd49d01d04222b13cf63a074ad3ea7731e07178825af06d94f44063d9b5",
+        "1d56cecf28df2ec2a53f40c922fc5e00f29a1841c5dab3e552e32bdc7e093c92",
+        "f8198e740601eed29824783699553d6df867771611cafe43ae78671c2ff469ca",
+        "d30828eaa90de56f05e42d8e19300bfb15ecde0c854d4023f51bddeed478fdc0",
+        "2b348095ae72138aa1028609dc9a0c4271c4c2ab1db9ed1512eb2669e5cae757"
+      ],
+      "guard_sha256": "3c5b510f8f25812975e2a7db4ccfb14a693c202b4b2068ab1d9dcce425a98f8d",
+      "seed": 3080341231,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.9073486328125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "boundary-s65-float32-float32.tar.gz",
+      "portable_sha256": "1ed1945bb8d1021f8357c8f14bccfd3aa90d82402405f92fcdfaf1b9b19a497c"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "empty-aligned-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              4
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              192,
+              4
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              5
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              512
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              4,
+              4,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              4,
+              4,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              192,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              192,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              192,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              192,
+              4,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              192,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "e9725e92512e2afa31121aa1baba8b1259dc0c128b2cfb2ca8f6b472079ce45c",
+      "latency_us": 6694.065933333333,
+      "samples": 15,
+      "latency_samples_us": [
+        6707.808,
+        6689.68,
+        6683.436000000001,
+        6699.413,
+        6696.282,
+        6687.384,
+        6688.12,
+        6700.464,
+        6687.183,
+        6702.999,
+        6691.759,
+        6693.741,
+        6693.65,
+        6697.287,
+        6691.783
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "cd3b57f7261d22de2dc15d3981123ddbb495b0d5db7decf6061f94172edf0f4f",
+        "ca67b796d9cf18c429fd959145fcfd3cb6cad2871fa11f9c22a136f44caa3479",
+        "d0968c8856ecd383c0a7c953bbdeee6d4374af1ad0c3ea58b8345e653c572cfe",
+        "95e93ef96465f96e75d0bcc4fb9bffed9cf4181d2f7e357a5d753e7376cf35b7",
+        "42b40df783be270d7f52e25b3ff4b1f8d428c7bcd8c9d0313ebc06be01afaa17",
+        "66ee6aac3f2e0f110e3922f09d951590622767dd35d62610bfb26e9d2ff41255",
+        "935221f42635923d374b91c10394f56333957bc373dbd8117af634580615472b",
+        "70a7c098b7d837bb040c96c5bfc4be3c507d9bef63d49af80f8faae69fc642cd",
+        "00339cfbf5bd199b771df6890e0e13aeb18944d50658bce3a960ddd18d48cc47",
+        "b32aa8be995a8132b08a2c4a72ba81b3e0b2a8a21359c7b64972f6e53aeacd0f",
+        "a8d6a320a88a7db8385cc3655e7a75868c922beed3380856335020cbde7d3d1a",
+        "828d74f33e19213d0c8a7a014e08567ca7ec7526cf705718ecfffe8b5dfec867",
+        "e0b4b957a8d1953fe2e6107b2fb1f03474b3e4b019a044839877f4c0b61911f0",
+        "595cb28674483c75f29d027b947424d3458b1b6d0a9bcc857c0cbe695351367e",
+        "58885f950677176f79e963d75aa5500a615bdfb585cd375b0d1bec7ac514bbeb"
+      ],
+      "guard_sha256": "1644014c0ffa5a1488ede297f7774091f80ed8583d3e8e6ef65772d2fb6a4e49",
+      "seed": 1245594844,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.62939453125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "empty-aligned-float32-float32.tar.gz",
+      "portable_sha256": "ab17ef17a4b7aa374a536677b5a0bb9c849f6db90765be0b1211baa6e2bdcae6"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "empty-mixed-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              4
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              129,
+              4
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              6
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              512
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              5,
+              4,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              5,
+              4,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              129,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              129,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              129,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              129,
+              4,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              129,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "f55151dee55b1c36e5959f008ec0a6f5ddeeda68024aa0dc1b01cd5359568884",
+      "latency_us": 4476.550133333334,
+      "samples": 15,
+      "latency_samples_us": [
+        4478.827,
+        4470.710999999999,
+        4478.4439999999995,
+        4475.977999999999,
+        4465.7970000000005,
+        4473.995999999999,
+        4483.419,
+        4477.905,
+        4480.829,
+        4487.343,
+        4475.789,
+        4469.5470000000005,
+        4474.519,
+        4478.9130000000005,
+        4476.235
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "02751c220ff53e0c309c34f0822b19e1197d34866464fca0c4ffb4a2182b30a9",
+        "e5dcd015b1b676bbe229fa07183ff347e8ce7f848bd867ae258ee4736385ad1a",
+        "33a63873fde91f6822555d6523f6d6d0cb0ab300c366b056e0734128ffebc0f6",
+        "a764ca05ad0e7c19f15e6ac69bc6bcf0e18427db31cb562ea0a33988c0b4dd3f",
+        "a68d6cfeb07dcc26cf62c2f740fb1e4699b1164594cee5f32aa32695d933fff3",
+        "ff62109fe9e6308ad07aeaee514c0a98ab4e34e9216eee9819d66b397327a837",
+        "29ebed49d887fe56fa2f563045af205240b8426cf2e453bba2a8c731da586d15",
+        "83573e5187390ac2eea4718d53c9644f3a606efaf8b4fff01622d45ac2bf34ba",
+        "a15ffea72b9c2233532a75bb3dd1d7096d1906b0b8e630936de679af03ed3016",
+        "f9bc8089f57f6b6dd53e662b6e4712e5ccdde99a05f8d295c6427b6a2913bee2",
+        "17436d25a76d9499cb9ccaf6920626b4d31c759321460f2d4dd145956621f97e",
+        "e3d43c5d0d515117d8b6657bc633b08aa80ef2944ec7d69032c374eac998545e",
+        "c04b8102ca90aba527969171d7c0799e367c383401e355c59703cf4a4c678a32",
+        "d4da37409d4bb24894a7b7dd9907becc83f5a8f915a6ca6d16e5872ce350fbef",
+        "71a9ad315e54eb7acd7c06f6502565edf35479431c5ab0283d8dff750d47ee1b"
+      ],
+      "guard_sha256": "3e6004e9383d52d75b5b9b83d689492d8a6afec1cb59ef877c93e6fdc5954a99",
+      "seed": 530967353,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.62939453125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "empty-mixed-float32-float32.tar.gz",
+      "portable_sha256": "adb1aac6fcfa0f8436a68c7da114d7727a9390333831ab420a6fbe6b46695e3c"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "mixed-gate-dtype-bfloat16-bfloat16",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "bfloat16"
+          ],
+          "beta": [
+            [
+              1,
+              128,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "bfloat16"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "261553db42497f77950331b751a454338e2132528a1cde82bc21f6829a01779e",
+      "latency_us": 4116.8848,
+      "samples": 15,
+      "latency_samples_us": [
+        4118.037,
+        4111.697999999999,
+        4112.535,
+        4118.475,
+        4130.971,
+        4127.608,
+        4110.794,
+        4105.424,
+        4120.282999999999,
+        4109.256,
+        4113.895,
+        4115.289,
+        4112.907,
+        4128.853999999999,
+        4117.246
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "864f98b9c63939717c16243df0c6fe4f4306ae9169c53b1000202c3f91b7d1ee",
+        "e104fcad280d9521088916e904a1d44d11f7d3ba8c00bf51ff1732811fd96c71",
+        "e19d0d3410adac85796bec2509368927f87abc82ac7f5d543b5ebbb01b841460",
+        "8663101e62ccf0f17bff22d4eeaf75964a105de043e36fea02b84d69437cd4ca",
+        "7fb8421d80508c61b464a2b88a94ad7e99dd205f1d28dad206174b06d5761979",
+        "4425a81bc2f0f47e4f31b21e158bf22af4d12f8d990bb5eefac6442732ca77ea",
+        "01f464dd8dd11748817b22f319380214bf8a287cddf66b73b72b65c7338de48b",
+        "8a7bb144afe927f5d68bfa97325d57b3787c2bd643ca7d3a61539638ee2489c8",
+        "8bda54a6456a8c5fc35e1933f697caff95f89d49ddf87b8a3e4299549abc3912",
+        "f2eeab28c0712bdfd2463cd92e78dd847a2fdb4d807d17aa81f70626c8977257",
+        "097d16709cedf758b23851da0e607cefa21698041ead671066fb711784127b5f",
+        "1958574f981d2c8fcd417b9e69429334ab6bca979695764f25a1c7c70023b842",
+        "4eba7bcf4c5c51234067f64852e123b9281c8b762896f49bd8ba78dc50e0eed7",
+        "73965062546ef957cd9ad9904dafab468eb4e481c86c3f79b52d5c2a66696eea",
+        "3e62e117726b2c50b26f24d249e5e0c08de42d29388a4df4c4a9df9b0c14c2a9"
+      ],
+      "guard_sha256": "5165f5fc5fa7a255f4d0ee69fc78fc345943d44be594d368f7e67b3f19e1cceb",
+      "seed": 2828092264,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.9073486328125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "mixed-gate-dtype-bfloat16-bfloat16.tar.gz",
+      "portable_sha256": "5a3d73aced1e6fbb4dbb4cdddf0e455b5a00105cc585ff293c2ea89f4f1bec5d"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "mixed-gate-dtype-bfloat16-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "bfloat16"
+          ],
+          "beta": [
+            [
+              1,
+              128,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "aeb9f9cae3aca39b08ccb2e5596deffab6aa39282c5d7d91c5c72149c9845f58",
+      "latency_us": 4118.5988,
+      "samples": 15,
+      "latency_samples_us": [
+        4124.485,
+        4116.469,
+        4119.484,
+        4117.5470000000005,
+        4131.408,
+        4114.764,
+        4110.595,
+        4118.605,
+        4121.323,
+        4117.424,
+        4123.562,
+        4123.673,
+        4113.101000000001,
+        4108.495,
+        4118.047
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "3394a8cb4e76b27f9a2a69ce742ed4f552a8c2fa742cfa4309edcde5dfb58263",
+        "df6b68659a7291a45c9c1f7837c97992fb3c249cb35559005c37ce3b4715e85a",
+        "819e4162a32397c5f81a0f5e0b717f8ff950f640a793809ebae0b5db91c5c7f8",
+        "e8725dd2150e4e67d2f2fbba0b4465afec3955e7e3e10d18552fd5ce37ecbfc0",
+        "aa9dc25d604db11a9fdad527c187a3d9ced0185c0b06ef5a23d657618d72328a",
+        "3384384d447529139af66cf40d0b5053d5c86ebde82a17451bc36d2ccc830e96",
+        "a3722dd5f56c5c6fc823cd2eb70c7131b80245fcb977572775d441a3ec7bc3b9",
+        "b8daa75b3950400e18a3033a19676c12107817dca92e6d47d18c0cc1b57ee1bc",
+        "204a1dff2aabb9a110f4346118d9bfd873eb1c0f74be28a6ca2770d0fb536cc7",
+        "ac6190ab94711a16f85c13ac5c0a011bb511c8063ca7d51da77d77613828b053",
+        "0300406995ff7ecc8c4a5e855c2ff5d43a0a66fc7ab893f8b5fcd35c732075d8",
+        "c194cdcd1d7e8ceddb01fd6f23ed7a109e1f3da615d8d627d105a82f7b7cfa3e",
+        "2490beb4089b5656217eebdf4894165a10738fbe0e3f09be69660bcce514e365",
+        "e6d2fcec627138e3e23d67ddd94f183fb09fefcaa34c6ec86839c93ec113b306",
+        "31718a1d52f80bc9083b8fd8086ac28c0f6008bf363261e978a2b3132a49631d"
+      ],
+      "guard_sha256": "b38c216cd33ccb0c8035e6122042459eb9fae6441b19499ee84c9bffe9da6798",
+      "seed": 1173193576,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.862645149230957e-09,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "mixed-gate-dtype-bfloat16-float32.tar.gz",
+      "portable_sha256": "6b4740ee3dbaab1b8497a5c8dce3a7f52735bbc43e5e23ef7af83c7e512bb503"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "mixed-gate-dtype-float32-bfloat16",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              2
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              128,
+              2
+            ],
+            "bfloat16"
+          ],
+          "dt_bias": [
+            [
+              256
+            ],
+            "bfloat16"
+          ],
+          "final_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              1,
+              2,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              128,
+              2,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "5d9f83e289011a130717f1a697e07db2a2a0bf0ec3f934b9077e72cfdbca844a",
+      "latency_us": 4108.2952000000005,
+      "samples": 15,
+      "latency_samples_us": [
+        4109.416,
+        4105.277,
+        4110.5070000000005,
+        4106.38,
+        4118.838000000001,
+        4107.717,
+        4108.015,
+        4106.309,
+        4111.076,
+        4103.537,
+        4108.189,
+        4117.596,
+        4106.817999999999,
+        4094.249,
+        4110.504
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "a7998210afcd023d0c0e1a0c84293112176f1b3d3da67ee4686a45f7c99aae33",
+        "71788de4e7905db906e2a631b9cc6a3782eafccb1cc66ceb85b739ad8a629b28",
+        "939af79f2b781085a64c865163252025b97160a3f3ebcd1dfda53cf56a68628b",
+        "58c3522e2369e9f47a37cc387b2e74d79a00fd354a476f898dda3498ae97d3f3",
+        "be5cee74fb6d2a1830c3a6a3441aef1c5c5ccff5a264174b269e2340e3139412",
+        "36f41ea9d29ba4f957c1bec72e9fab7f464dff874f1ec679f78503b546998b54",
+        "4baf7257d99b3de7badc3a45e49309509a477c963139f8928064dff191427c86",
+        "7d4da55afbfbb9f0aea896256c407ebeaed5104533c6f91ce7580aac9f3522fd",
+        "87e9e7cbc3227c614c21fdae42f1b4c961e317d09c8fef8c35be1b48fefd2974",
+        "a004d7ece46e1fdd12a425a2d130a937091fd87c058fb3002e5aa4698be467f7",
+        "f686146f11411cbb5ac8494e2130db897c025ef7e6add7dc00b688504ebc8595",
+        "0524c59b983724a81df0dc16c02e331d47a7a6b71358094cde885838ca85cedb",
+        "1ee63abed3d9b19401508f21859e4da30219fc7d57ed8ef02fd16aa21367689d",
+        "abd8560c96204758a6202099d456a3c0c3dd3f3db07fbe8c837fec45b2662eb5",
+        "9e83d5dcafcf8c25a5c9d3c935b9552342a1945fd917875b170232622de704b3"
+      ],
+      "guard_sha256": "3b9c6f787d8798cd8d9621ba4d25f4ec1ec7df810fef0b0914fa6fbe5f7c4e51",
+      "seed": 443562134,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.9073486328125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "mixed-gate-dtype-float32-bfloat16.tar.gz",
+      "portable_sha256": "e5bc12af3ca2132376cd442b03d811a8abd1c700cb0b50480e498c22bb75048b"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s1024-n16-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              1024,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              17
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              1024,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "f89e3e0e400924083653cb6b8116957adbaee62544537b457f1d0624db18eef9",
+      "latency_us": 37768.44906666667,
+      "samples": 15,
+      "latency_samples_us": [
+        37743.361,
+        37753.723,
+        37763.632,
+        37788.46,
+        37747.551,
+        37792.975,
+        37775.695,
+        37743.903000000006,
+        37770.685999999994,
+        37775.47,
+        37787.017,
+        37782.629,
+        37798.017,
+        37768.28,
+        37735.337
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "fcf4b6742a43f9e88662841a124a7b8d2e272c6e81b3a7313c6bd9a9cf0f84d7",
+        "0680c84d6b73766d07b2513f8e96c6257ef1aab8283e3c01a36e274102f6a544",
+        "4119004bf4a99986c06e148a5bf337743b0977275a7f735349dcedf6d89dee3d",
+        "0a6ba8e034571f9f11d83c74c55fc05834e140dd6eb4e39118a04f3ab84a5c6a",
+        "f892bd20f1a9f563a2f6a9a26411fb6b77966c12d9c02b923aaa19432d9ae266",
+        "9b148f5307f79574b7605d9b82ef784b09c86572d8d9614334bd7b3b1f588513",
+        "cc9a2e18584c9a685d41ea6c72186281d037b612a2822f7def6ad20d63284678",
+        "bbe5cae6c350cc2d91efb8fe282d534eb2344b4eff1632ad5d3a8b9ad7bb48b5",
+        "0fa78a2d2d0ba49a51df983b0a96611cc7dddc48b1b603b5484effdbfabdaff1",
+        "d7b67bfbbebfbb238bba9943ff9c3f984a45acfb7725276a945d901d1bda77ac",
+        "62ea06de2594d1eeff00bfc0eb6b577bfeb1e9027c8f5d0e0aded50434b1e9f1",
+        "758de53afcf9aedb8c2bbc123e966c8df312b4a2dcafdd271d14760a0760115a",
+        "bf794e8eda522f791ddbb1a74cbec8a98bea2e38a1b64d6fc63ee8317c51d6d2",
+        "ecf61c9a44273d9cf7fbca044d9e32894c97ea8dac78b3883a81f38efc1d36ff",
+        "175ea9f30c5134175ed0eab31c10471fe75b22a7fa37fdf931aff7ff0520def9"
+      ],
+      "guard_sha256": "4d7855f0e1dee0613248d386ae73ac7a83a1fcf2670a121977ff95a4eab69bc8",
+      "seed": 3758098740,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s1024-n16-h12-float32-float32.tar.gz",
+      "portable_sha256": "03e04be1d370d98265cda9b8aece18c8d566b165996caca8706dd12a707c3e40"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s16384-n128-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              16384,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              16384,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "3af43b7ad378c757dfe600c81b3ab500f0225c955923788dac12f80dd926101f",
+      "latency_us": 960211.2682666667,
+      "samples": 15,
+      "latency_samples_us": [
+        960132.522,
+        960192.008,
+        960138.6220000001,
+        960213.267,
+        960174.126,
+        960211.7409999999,
+        960350.221,
+        960276.4349999999,
+        959935.2440000001,
+        960288.547,
+        960246.5989999999,
+        960184.548,
+        960300.9029999999,
+        960143.747,
+        960380.494
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "184500f26af198bf32f80801ea8532bccedff2485212cc429d102e4c23a21c1d",
+        "a8eadbb08dafb141e6a365c5a0a6b3f26d3f48974317158a1694c639116d35b1",
+        "dc41518a439da5ed0b96317235a3b701a8246cb7d44d10ea3106deaf3c4bb280",
+        "e21ddc72b74e1ad10df31eda7f59e179f0c206febe9da9b445f264ed73a4c2e7",
+        "6e17a27558dcc4314e19af8c0482c36469b741c2560348bc15f80534e84d8232",
+        "cbd466a992c542df7def2951aab57f6baf4354c34adcf686867db621f3895b8d",
+        "559517616989dc09cd879f0f06e76c4550d09654f8fd5693c476b6f32a81ca2a",
+        "95094290be74afa8e7930d3ba9b19ecb926aa8a294d45861a17b92d3db5da47d",
+        "2404fa154df3f5c08726db1f023566b1f04c8316aa7cff53924ecc45323d9ee5",
+        "49b8df73da695c8c99355fc2457e6c4cdbb152618abcb988ea63f60dd03e0128",
+        "13ac8299a54cbdb75dc9dc275f34cc02d8a4f1fb3a81a69da7136194d9ef5c76",
+        "899928f5d3618b96df29e2584f27d1600a080c62204d481843c0c6901856b885",
+        "068aa711ee8f699a60ae2cdfdf91dedfa92bfc74fa5d6269f5ece6507f01dbd7",
+        "bb13ef857ce1d5b43d935b797236bdec7668b77af5f04f810a9294f27a7b5316",
+        "b5080ebe9f764190a48e665f4993dbcdb67862b856b4a200d7e5c25bd91084f8"
+      ],
+      "guard_sha256": "1c47ddea5130e67b49fc1ffda3a341d43634735fb2a92dbe8def531cbe0db3d3",
+      "seed": 611372292,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s16384-n128-h96-float32-float32.tar.gz",
+      "portable_sha256": "d538123caf8c65fa522506bdc4807f523111b19c901baea37fb76e2b7acabd64"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s16384-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              16384,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              16384,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "103be1e4dc339264a1ca6724d689424dce0bda703792292b9dae3617e9f6f553",
+      "latency_us": 670113.3200000001,
+      "samples": 15,
+      "latency_samples_us": [
+        670016.8670000001,
+        670170.43,
+        670105.799,
+        670131.6379999999,
+        670137.289,
+        670168.095,
+        670149.865,
+        670110.439,
+        670103.585,
+        670029.9770000001,
+        670042.128,
+        670135.688,
+        670057.485,
+        670238.4970000001,
+        670102.018
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "4c2341ebb7c7c83612601e21c8e421351cb83933e66a4e68a67d466fb3b9d48a",
+        "5ad6c8679579f58333ae2b467f0e290cd2fced2ad9c889a0d585e995d6c48d14",
+        "f338a7c46bce0572207a1bbc330e48cf9fcc4d6fe6920fa06ea15572ac369940",
+        "cfaf7856413736bc9455e005db022948944de01e2677f47b01ce6eb97dae34f5",
+        "3610756ee55c6a2a934b2570847fdb03680061b340a9187159093d8b5a39e0fd",
+        "38b0ae60291e32041baf634e378afa5abbc1dc1a9317fe324ff63bc67a0ffbf4",
+        "f2b8418638acfc24e94cdc2f63686245e508b8e6ce8b7a205241042d8e5e8563",
+        "cf947256a46b8f7d36a48fc40d2d01fe3e505d269a03bb6308cb2342b9c1bbd8",
+        "a604fa588cc3d4c430e62b21f3d43a96ff77f4baaa325e305a130b20e7eef1ee",
+        "f17b55f0d061a4447d4764f75a5af010b391a4fe2838368183ac54c00223e893",
+        "c648a4a078f26b045a9a6ebf07485062e308748da7949a510d486e4108888672",
+        "e8dc48b3f40e4e91421eb581f2cf243a21bf5dd72f0af5abe5db92da5b2f2421",
+        "36e123622b12f8be449db01b4d6cfd4c7364de97cc8b03451ffd0629d88797fe",
+        "c02da12f36b2b3cb4226ea51876b5dc5e932999e34fcc55eb544af620f00a0da",
+        "e428cc0e5286b2a27fa2ce33a23bace03b1f3612fff1592f74d9e2b543caa23f"
+      ],
+      "guard_sha256": "738e926612eabeee55d489ee4c8e9cb075b43ebd390b1de9bba4c512000faae9",
+      "seed": 2200831709,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s16384-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "61b2912b68110f1e89d7e83e472d2d54aa8cb6e6009d0d12b2410a5d4553b5b2"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s16384-n64-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              16384,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              16384,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "c9278e1f827f79c64b382b06c24c2f891bc2493ace29d55c45a5889bf7f5f5fd",
+      "latency_us": 603689.5048666666,
+      "samples": 15,
+      "latency_samples_us": [
+        603802.592,
+        603647.596,
+        603550.684,
+        603674.4,
+        603754.1579999999,
+        603580.7109999999,
+        603810.567,
+        603735.419,
+        603866.577,
+        603587.5160000001,
+        603601.432,
+        603605.6989999999,
+        603757.64,
+        603622.957,
+        603744.625
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "61e17a17c21ab730777958a035175e3f7ec9fbca7197adbb8bba443ab85e1fe7",
+        "4a8cd1a5d4e66079f788db4addf7c3a52aa52888d9d453de919571afa151a7f2",
+        "f3280138bb7e63921c2446e09e38b0e90f1ebcbd13186bddf9570749cf5725df",
+        "e3d987310f1936d2f51ef126ed33b6d25fa9dc54df5deae7998141aacba8b383",
+        "31be229801a2601b95279c0d410250f63af50f1547d9b3ed1a14dddc5a86e186",
+        "511830c16e34126f97e0164b3b2c3a3dcb0d3dff97cc90dcf74bda61ebb33866",
+        "70283650063629ac87237a513e05f8969dd78f2dddf49bc0950cb8b1779dc3d5",
+        "f079c479d87e71be938aa6661338fb1561dc0f0b172398e021806cf60df5170a",
+        "d13c93e18db65bb6e89112190544a705d6deed090be87971f0efbe0fe7fa0af5",
+        "2634d0fab9860826794e955bc8ed09acf21577b044d236d9ae0b3db8ce01c133",
+        "5c36f0bc8ef9a3983a9a5498a3668b67c5a48d190bc46fee9f0e73bb03d1dd08",
+        "6e5b44a49f3d8b6512fda507b1f73137f360b05c55e9ca8506b372a3198dfade",
+        "376c99b82f5f9f1d2fc283d0e1b6d6848820fa78defc1b479957187d0a6981e4",
+        "45f8db0413de3d9496b1344831a873fc891e654b156d88f98a9a592eb18bf9b2",
+        "484ad0d48f48c07253cd9b93eef618ee22ddfe221760b64823609716853f3d0f"
+      ],
+      "guard_sha256": "49d5d1c885dfbeca605f7104b0ee9222d708dc9b60c930d86058f58ce4c9ddc9",
+      "seed": 365103341,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s16384-n64-h12-float32-float32.tar.gz",
+      "portable_sha256": "f92e9a087fe63ed434293981da0d673d880c17edaf6d00abba02afd706628cd8"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s2048-n16-h48-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              48
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              2048,
+              48
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              17
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              6144
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              16,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              16,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              2048,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "5649a3de97ad110e330982e6bea2470e6d0d3551a98c68a206b11ff5e0e56f4c",
+      "latency_us": 95876.88799999999,
+      "samples": 15,
+      "latency_samples_us": [
+        95895.42899999999,
+        95876.373,
+        95870.83,
+        95931.848,
+        95842.48999999999,
+        95918.13,
+        95862.73300000001,
+        95870.03300000001,
+        95869.386,
+        95865.20899999999,
+        95839.874,
+        95923.326,
+        95891.633,
+        95850.241,
+        95845.785
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "ce5c21088bd61237b6fd24a660e8cdf99008c38791c711a5993bb5402144c0ba",
+        "0b6fa17dd185df21626096cee7e5b9eb696038e6edd0eb00f8915b609813e302",
+        "77212b21c60276109b2b5a185ed5734b126cd99baae0dfd8da844f1082a68cb9",
+        "12600e5837bb3c36d10c3d0945b13c3bd2da8da8746aca85835848a973bd9d66",
+        "d8a217966236c438993cf51d63c7061ade081cabe00af51cc1cbb8a47fb841cd",
+        "f5d0fd23d5fe587c9c4bb19147d7b15fa0eacc3f3d3fe1d6231c1e51a53f1f11",
+        "2e3c4b02f9eca486b51439047c9392bbe060367c1a5ac23dd2827b5e7a399332",
+        "7623c0d71668446ec1f9c7e639a5724d7ede688fc2d320997b20070ebbacd09c",
+        "0c6fc7dccb332f7b28f395e36316e60bd4030af631e03ef622c6aa5f60106e85",
+        "68a14044e698ade2cb4d87cf05be62111f0aaa3cd75bb8e194d4d539785ac8cf",
+        "0ee90981b257cb2c16f1bbb967c8590ca410c60d22c512d076b59d4988500ddf",
+        "50aa73e0fa8286d3ce710605c4671f29dd31ac8889b59468e15d72873e14d2fc",
+        "bc2d143de911be52e1387bf5719f1550d6caf6e56ed18703dc0e82d98a0d9d4b",
+        "9680046c04ad1b154dbe3445e4ef78473067a5c0534c4fca2d97664de1f352c2",
+        "03e15188fc07d48981aa533585faea998b997bd76864fce5817e1c694ad1052a"
+      ],
+      "guard_sha256": "7b999d263236423d613e81d0172fa37fcb0f9bf32acbb60794c986e48c1fe462",
+      "seed": 1543544334,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s2048-n16-h48-float32-float32.tar.gz",
+      "portable_sha256": "01f7f3786563b6ae1df2d901794703a67d695badf46ed1e6d6f078a7c92d9f76"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s2048-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              2048,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              2048,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "b2b2dc93563383dc5b31c9220ed8843ed39148cd8b2c4d8f3a67418e1ca61474",
+      "latency_us": 83823.69099999999,
+      "samples": 15,
+      "latency_samples_us": [
+        83829.102,
+        83790.264,
+        83813.776,
+        83817.924,
+        83844.56,
+        83820.996,
+        83833.321,
+        83840.272,
+        83839.47899999999,
+        83830.141,
+        83839.572,
+        83823.963,
+        83787.336,
+        83829.815,
+        83814.844
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "63798c8abb756d3a1366d918e6df584e5a37745742591623611ab7ba2ece7f19",
+        "3281b202f3e40b5d7ddb9f8ff7cb8a2dc565f0d5c432487d93a028fa560068c0",
+        "84586d8f5ac03865c5496cd37dfd23a3ddbf0193c8bb641c8c559211bfae3ab0",
+        "be40c82777c7c323f247f4d87773dee8918e5a7cf0b5aceb8e21bf5fdb3ebd0c",
+        "7d350cc2a9135ba32b7eeddc6fac123636e89fe6daf0d2ef3d78dbee4b5fc916",
+        "b1b9fa0e076a897b1e5938a83091cc03ea7faaef0b88a9361dda335a7ec5b1b2",
+        "b0e67de0e6d9f0e0af92fc957ae2fea46de79bb119cd81d8fcc0483bb536ac6a",
+        "fcb51ad32c782c65fe5385017615032a8e13062bd0799e97cad91dd30595b2d4",
+        "608cb91b25c3df0fd986913ad465465d3fdfeceafa0408d78763a3f115dfe51d",
+        "2b757e8e90b4343b044708bfd6a53e8fbf3e284a39e95de669dd87e282a0ec3c",
+        "3296798e93950fbfa6d4eb87b3006822970ded46fcb008c5742be32950e3dcb4",
+        "83c9490b1fdf9a3af3b9233764bd30276989190e23a124bba6d8d7b64ad335e4",
+        "9d00b3288e4ca52a6002da5ca6ee46a857e7615a969a0e7bcb6eeff2413613cc",
+        "1b6568f41f3fa5fda4d75199f29125ddf3dd65ef83fd11bb268cbf02a48f2f63",
+        "0c3eac75007c7781f6632f97ff54e051cbca93d7c3bce888dc44c5cc264470f4"
+      ],
+      "guard_sha256": "01b7d1d03890743975dac0ac9ff87fcd29dfb3cd027f2222f96324f302cbe735",
+      "seed": 1347554701,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.62939453125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s2048-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "60851ffbdfc2b3bd3ab05bdf713a3ba5663ba4cc855ebbe1bd80894dbc9a9385"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s32768-n128-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              32768,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              32768,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "2c685a90019292f564c0e5928376b105d146947f8cfa7689a57b5263eaed8dc3",
+      "latency_us": 1209541.7400666666,
+      "samples": 15,
+      "latency_samples_us": [
+        1209538.93,
+        1209527.012,
+        1209531.5760000001,
+        1209269.652,
+        1209648.173,
+        1209416.0059999998,
+        1209465.071,
+        1209507.7289999998,
+        1209484.3390000002,
+        1209644.039,
+        1209619.038,
+        1209423.995,
+        1209817.6060000001,
+        1209816.9880000001,
+        1209415.947
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "5396e6ae2a306cd8bcaa1f99a178fce2331d8660bcef1354abe46735e9347916",
+        "2859ac3782113604b9405ac013f3e80edf2a01a694ee76d88624d20e1c756fce",
+        "9bcb6792142bb20412c92125411517eae95fad3092ae6e6d6d9a4299930f7967",
+        "a888e4214b0a8b43be5f3781e64bfb5abaa4850a977a4d2d22c9fee6b976ffac",
+        "54b355742d816021b85192c3faf3b32f92b480e8e906663081f1ae36887d3b94",
+        "df17b2b5ef9ea8da7a3af0f18a1ab25bd96133e2e6f0e59af86e1eabad168d26",
+        "9d1541ff958958a04a659edcea03a1107693e281fbcd7bf7ead3e922dafe605e",
+        "f2faeb90712604159b2c18d0a67fe92d389a7ec8424afa55638ff13fd47f9cb3",
+        "035975f8c8bd5053cf9b3d9816fa82dade762877a6fa8299422b97141f51d2bc",
+        "cc011c4b697ef9974a4cff11255f28492443b35c7dbf45f6cfd07d88e4f807fa",
+        "53e61934e42ee6589741d11340988c57b0861c5a52e793e04f2e29f8a70380ec",
+        "9ba58d26c461d71afc63630017ef729d49eed6d5f8acc8d6e77592b4e5c06cb4",
+        "281b6d87c1259715d4e9897bb4e3e1d569a6097a6566901f59e085f498f142a9",
+        "8f68a61b9eb7d69edd8048a58e4db0affeda20c066667a4fe5eabdc35d300e24",
+        "6d83edee330296e7bcd54dd588dfaafcf77a0dcbddaff1b5ae2e37fea1704281"
+      ],
+      "guard_sha256": "e76c6cab8e67b6a60eedbc0d14e6798d53ea7f08f50e6802c8f7f709f5bba8d8",
+      "seed": 694047197,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s32768-n128-h12-float32-float32.tar.gz",
+      "portable_sha256": "8a0186630c29d68a2ad8c5163858129fa0403504d68c7469095c9d3a76b77767"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s32768-n64-h48-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              48
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              32768,
+              48
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              6144
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              48,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              32768,
+              48,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "8e1661aee8f59e379621aced3945b221d2ea53dec88808fa9e88968eb5302819",
+      "latency_us": 1534314.2062666665,
+      "samples": 15,
+      "latency_samples_us": [
+        1534122.1430000002,
+        1534009.143,
+        1534341.9980000001,
+        1534209.759,
+        1534289.632,
+        1534111.834,
+        1534224.061,
+        1534894.381,
+        1534306.298,
+        1534431.922,
+        1534541.852,
+        1534090.839,
+        1534326.057,
+        1534308.142,
+        1534505.0329999998
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "f539d5d5b20d8b7aac127e3f59a5e4fcd2884ff1205575d032144f1d1d90b7b0",
+        "343cf0487751e89236099d2b671fdea08acb62403b1200c3ff6b7ea739d73d52",
+        "d3c5d23b3c474e11e1fa7a6e7850bfe4500edcc8894813c969ce090ae86128ed",
+        "394fb3ee67948633076c8b8931ff2fcca6c57a879d4dd535fa05abf85af87603",
+        "9bc0598c4d3fead6cd2746ee382a89aeb5413387e48342917a032f10e875b557",
+        "525d9e51d3b6e1b3b417d43ad3472887a12db66c45b2b1702b675357826f879e",
+        "191f6ffd67dec027503760f9d5de86af44a0c8be629c03c52c43ff46eb9e8ef5",
+        "bfa0282080011c797a36291cba12af487871efb721e5c8447002eee5d6f39939",
+        "0922a5b055f7e0611deb07355f0e207874dbc86246b366f9b074119dae70624d",
+        "c2f840e48a3a5598aec690779567d156c556b9f68217c11314ad107e64cdce08",
+        "1e48a2c8a4f3f8761a58f5ad3dd27c1bbb827ca79cc7d6f35190bad8a3fe5b3a",
+        "a01ad9d5e4573357fffa1bd78f02b7c398473b2f53a25016154a43885506d499",
+        "cc85fb1c5334db1412960af4b2abe01439f78aaf4f45b90ae6ab2909fbeedb22",
+        "7692e61c5ea14f00eb9974457e49bf239590b274bee347a281b53c757fb769e5",
+        "c886aca173940aae5f72af0b9d1438e2637bf337d29921393e8b0eefe60e016c"
+      ],
+      "guard_sha256": "affaf328ebbe7ac976cf579f4cb552e52653858d60c2cccd19f2968224646226",
+      "seed": 4132998382,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s32768-n64-h48-float32-float32.tar.gz",
+      "portable_sha256": "eaa7f02db2ad1dce0da493807d95d777d9e76e18ab72ee935e5c39e78d63edaa"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s4096-n16-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              4096,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              17
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              16,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              4096,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "81fe060244974ad5304c284d47e8dd154bca7902b7f74a30bf6fa0a463a9e1cf",
+      "latency_us": 151014.1342,
+      "samples": 15,
+      "latency_samples_us": [
+        150973.697,
+        151063.263,
+        151018.392,
+        151006.612,
+        151014.256,
+        150986.03600000002,
+        151011.071,
+        151031.273,
+        151033.965,
+        150989.605,
+        151017.98400000003,
+        151056.84600000002,
+        151033.418,
+        151003.399,
+        150972.196
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "427701950812ffe25e7e086ffcb6d5b64de4aa55891af75f05aa16f722cdc219",
+        "d81c0db255b936529b37bb136e5bf63cb0cdf4077174645dc858cd5f8e9d1e34",
+        "55bffd948f1662558b880f9f59814baf729f67275d4a4e4748f27b160cb61464",
+        "02475de3cca7b36b7af8573756dbfec09d7c545dc08ba73cd303b782ee734526",
+        "3160c971fcdaf1c02c83f2c60af89b6a7bc923e4dd0f6e3be1193914598ae8b6",
+        "5eeca0555585ad6795582f25a60ab480759a2116701a18b51e6a6c547436e6c7",
+        "dba60d9dd73e9b69f70469c42acbbcf8b3e8747a0827eefc9df4389eb876d7df",
+        "c6ff913f0645423ba8fd930f05fa0afbab822cc91ac942a1bb7895447b4c0a2a",
+        "48ca3830b4010580ee5df4bdf4970f52114974db593030db7b03a94b2ff449b8",
+        "292b5609bb1e69355b8e8ccbf7ae9f17229a4c6aae734eb85f44723ab4f588ad",
+        "b5a5e7de435e634f83d6f1a52791aade3c140ca5f5230da1ccc18cc2b7f3bf1f",
+        "c6d1a5e0bf05f02f734af6a786dcc0b3c32436efec05c095f8a9fc993679edb3",
+        "155b04876a02620125aff365575c4144a83d6a34c641c1e2b9b74d7f8e0dcf76",
+        "dea613b4f1a883c2ffd9e4a433a1dda31bd4880a51005de7333593fc5195cf80",
+        "e243e89eb6d38fceca84955da5551deca264149e5850b563681207ef87ddac32"
+      ],
+      "guard_sha256": "6f879e4b0c70e9ecc3358e4ac442ef5fff65d647a24c543555e4c01c5b04e485",
+      "seed": 616755254,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s4096-n16-h12-float32-float32.tar.gz",
+      "portable_sha256": "f26d9e43e89113963ec08740bcdbdbc7b3a67025a8a8322ba468d6736b3a71b3"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s4096-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              4096,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              4096,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "2a956c6af262b25195ca8347d90f85500bb016a63464f8963883d44839128e2b",
+      "latency_us": 167502.6646,
+      "samples": 15,
+      "latency_samples_us": [
+        167523.826,
+        167542.257,
+        167567.032,
+        167521.587,
+        167453.92899999997,
+        167472.63799999998,
+        167479.992,
+        167489.374,
+        167542.612,
+        167463.13900000002,
+        167497.693,
+        167454.447,
+        167529.22699999998,
+        167504.198,
+        167498.018
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "7e689494f000aec0443bd4b498e29ba26fc44c378800e4af78667e50a15581eb",
+        "d86e80063bb6c43d91f2ea5e86cec2a38cbdefcf0ecc18a68cb280691be55ff8",
+        "1bb4f32bff4c48a42628df288b91096b7b99e40a280984f59e0faacccad6d12a",
+        "f1578a12cdadc87da2d17d38600f386a98d489ef6c35c5a22ec2cf7ff60633d1",
+        "03d6b7574d10426ddc84a62609e5752a9ab1fbc0dae170c3e2cfefd8cda8aed6",
+        "83ac5ac752a89ab06006c587066c8cfa409c83d0e88331aea49e4125b85e8e8b",
+        "e50a5c123876961e0404247728aad19c98c1504e8a102ea483f6d52349a1a863",
+        "d4756196d6ad1d38cfbf0e08172e6ca9ef74825f4a8acc2123f2beaef707a536",
+        "6496184611a33fdbd0d031b44ab786f832fce0527ffe3183f2e21001bcccecfe",
+        "62ac57af850d0d31cce45a3bf124fed1e037aa2f207da217a148685430e055fb",
+        "aa354c923d133e5db0497510ac7f72561b7e9cc2232a1da29f492f66b72edfed",
+        "099564358a9449c8d5f0ccd6cc14abbd29d1a37714f7c0d2f4aed0beee1a2d23",
+        "394b2b6cdabe790ad46eb10b0d30542fbf51050204e08d13db47ed7acec1738c",
+        "1aa9420bf326ad13b9afb0dd327fd83a58b33662b299dfe7eed640f31ea71c14",
+        "b8f3403aadcec8ce0c3f9469054c7e215e8d10bf4a0ca5f408ba81483c14b05c"
+      ],
+      "guard_sha256": "a84b08891a39c10372b6c156e13971ed76d40476de98708e90192bc5ea4675dc",
+      "seed": 1801019230,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s4096-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "4f99c7f504146abbbecf0109dffcf99727e8194d51c7fdd9cdd2104d3d53e0bb"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s4096-n64-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              4096,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              4096,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "d2233cacc12c45eeddf38523bd50716cdb6a9f0d9df49d5936311ac88f03dfa0",
+      "latency_us": 240630.7628666667,
+      "samples": 15,
+      "latency_samples_us": [
+        240576.785,
+        240677.813,
+        240665.30800000002,
+        240695.279,
+        240643.693,
+        240623.87699999998,
+        240610.048,
+        240661.959,
+        240588.796,
+        240676.52599999998,
+        240540.351,
+        240569.497,
+        240627.84600000002,
+        240610.405,
+        240693.26
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "29b273b176131736ae47f676b47af60191ce39b0215b4a98101ad7104aaaa3e8",
+        "8e71cafbbe7c942a854f2391b52e60b67c3f57e7c09832d43aa24d51f596c773",
+        "2e5f9aba5343a1b46207933529a2265f21af39f80651913dce2eea8377e64fac",
+        "69bb91b1c1f478f3f1d3ecae1e1351bb13e412b218b4495bf6dabbd3603461b2",
+        "7d7ae57053f4d0407fcf86afae0285bc4188e521752079e030534cd545545a12",
+        "9e5c5691d19ca85a22808ef297a6ba7a1c9bee160ba4cf23f8ed65d8e9cfe96e",
+        "3c539e02951f715bb129d0558620775353b92109469acf51f64af572142a386a",
+        "6a72a506eebe13b50973304af94bb69d63ffb7612772a4193ae80b1b4960f7e5",
+        "3dac001fd3fd8ecea332f36177ec578a20a0a1b275bc59e97c1791ab97498d7d",
+        "07e58d92ba302018248e0ef9507f1f0aa0ecbffc68eba31bf0751d72b82d19fe",
+        "6dda0d20b13844707cc90fd54419c2eca8b58ec10fdcce275ef441220396244f",
+        "e1ca63b7bbd3bb6e6df3ec4478c8635279208ff47e3f3cfe2e28cb3747c47984",
+        "158af666e758a29635615c625359cd5073d3f95ac7ab9efcd94036c7e4a6ab4b",
+        "27a34a42670175cab9d8cde7a5a67358d35c7637444f7143d73cf59395e6f74b",
+        "43dc203fd6c302b4354ccb227f636d13f65cff2c4d738bf4ad2c7f525741ac14"
+      ],
+      "guard_sha256": "95f43ea913b32813e32bd851d7b68c57545155b3bbf22487e494848b2e09b499",
+      "seed": 2116415117,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s4096-n64-h96-float32-float32.tar.gz",
+      "portable_sha256": "fa30167fa0e58a5d1a65de3ac86aec95fdb154292e048801d50c63a838f19426"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s65536-n128-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              65536,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              65536,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "d16996b9826776da5eb78f63987f02d000206e92eadaac1479193cf08453a230",
+      "latency_us": 3829602.8211999997,
+      "samples": 15,
+      "latency_samples_us": [
+        3829441.888,
+        3829675.866,
+        3829220.1679999996,
+        3829542.935,
+        3829637.29,
+        3830016.214,
+        3829878.5640000002,
+        3829985.355,
+        3829500.39,
+        3829958.688,
+        3829431.0439999998,
+        3829459.472,
+        3829532.655,
+        3829525.81,
+        3829235.979
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "99eb2f96e141663618fa375514f4ef2b5e5a634811a7cd945c301e78834debdb",
+        "9cf2fd47f5c3085df4ee05b8d684f8ec619a596893dfc4753d269cdbb9d110a6",
+        "afa8e4190a853bab29f7869aec5025a0f93355545626c34dbcc41cb44708eaa0",
+        "2daf8e98f6f12d73c8ebdda8a325c10bc99ddf5820014add49d2f81dea8ab3c7",
+        "6605c214a368898a62d3b18c22e3678aec8a474d0fb458dc616102232f445427",
+        "ec9d7564b42d1e27395a4b9322b9558395224ae12d8c9ce61d824bdeed461049",
+        "e287bc8862109675033ccbd148003fe35ddaa128942deefe80846e06da07b98c",
+        "fc28b3dfdbe0634cc576d186997822a5cf9f21ae2c83f93f947853f6950928ab",
+        "4dbe8742136f095f036df01d289f30d97ec19e9795a549ab49d57983fc271777",
+        "64cf1746483261b5ce5c7b815b0e25dad16741851594467971b2e8fa3cc14f80",
+        "3ad97bf3838fffde69349ded70def991d9edd384676386645c2b498ff7d495b4",
+        "0be17bc13cf88552aac1999116ae877067cf70ef82b97889a7c96d5c9fa1e157",
+        "114770c66c809c06bd8b5d1b2ec2c60cdea347983b0eb9501c0a59ef1b244ee8",
+        "782feff340d3aab571acd298cfdac4ee93acbf8e62daa5d3323c6cbf4f82fa8a",
+        "ad0740deaee6a504a7cdf7fe5fc46b704f3e83421d7ce7a20ee2157f4c07322f"
+      ],
+      "guard_sha256": "2831a811731e5a0a16c5b11348c93dc02e62c5633f2fa8ab4f89a752ff4fd963",
+      "seed": 3861674033,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 3.0517578125e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s65536-n128-h96-float32-float32.tar.gz",
+      "portable_sha256": "d3b3845f56f29ebc944434cc3bfdb61c29a5902d45bcf24fecaa94ef73007b09"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s8192-n128-h96-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              96
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              8192,
+              96
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              129
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              12288
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              128,
+              96,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              8192,
+              96,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "867b6f2be6978f3cc5fb90e9a019a374c1ecc9c96a45da5aff4338c9d50192d3",
+      "latency_us": 480770.67873333336,
+      "samples": 15,
+      "latency_samples_us": [
+        480756.219,
+        480693.957,
+        480857.794,
+        480780.42799999996,
+        480842.717,
+        480670.096,
+        480710.35699999996,
+        480736.31,
+        480811.84500000003,
+        480695.972,
+        480832.85599999997,
+        480705.009,
+        480795.789,
+        480780.74,
+        480890.092
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "d6e6ef9232fefe9415c0cc4d86ef0d5fe3c9b1694e56022164a8726218742810",
+        "37feb3b332350e48bf7128be811f2a3bf8eb586f4649fc847e21a5d5d98b7824",
+        "a6da600a45941e2b7c2d96b38ab616790ce4976fc1c283df03d66bf92536c926",
+        "5d10ccb620c44f55df944c7d1ec96598e712975c59ffdec97d45ab8795e0bdb6",
+        "fab9b82a637b8e54a836697cc0c6977690932a246ec551bad82c5d025f4745a5",
+        "5c12bfa4843466d25cc560cf1f0bde0fde63f13e9d1753c57931bc4b0ac2aafe",
+        "7a025791c9487626cd9de054d67e1b8d6e0548ba3d8fed3099ed48e80ea7ff7d",
+        "b9bac7aa211192030e21c6b7fdb19126458a9a8bc4c0d69c541c375bf0847e30",
+        "6b980b787e47e1b81cba4ecacd4dd6564fb76f5fc1d0f7013c0864b00909cd27",
+        "046539984e50dd3bd19aeac54d0828479861e8f594e02a7b6f6c9c4264d328a8",
+        "608c31cb4cb3d9ebb11c20586e901a9d47dfcee4b8394183fe08d6c958c6e21b",
+        "f3ccc2b187f5424312256897c93bde01b0581cf85a229e707a531f3297528204",
+        "14d0e8f1f84e8ae619eb742cdd197c4faf36e2340024230a1557354695520181",
+        "d62e8437897923da03145b4c8b7e3cfd440fe339857e4f6ac21fbdb9058b29d1",
+        "5d9b8f319a8167b279d5ef8dbcc70a6bd4d226c4b6566bb3e01efce54b4718a0"
+      ],
+      "guard_sha256": "b198268ff39e58e8c3a6df90c9b9f961a0611f5ac6d8544fc8024337f3b55f30",
+      "seed": 1491213329,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s8192-n128-h96-float32-float32.tar.gz",
+      "portable_sha256": "0a1b6fefb9c8b1c12e5fa811941f17af9932173aa066d45df1128d2ed9c1f8ea"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s8192-n32-h24-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              24
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              8192,
+              24
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              33
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              3072
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              32,
+              24,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              8192,
+              24,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "c37a78d361fb7228abed0dd3573f38832370618b76661b3bfe45867592add31a",
+      "latency_us": 335556.85846666666,
+      "samples": 15,
+      "latency_samples_us": [
+        335556.15499999997,
+        335532.76,
+        335542.885,
+        335563.221,
+        335592.734,
+        335554.47500000003,
+        335520.02900000004,
+        335506.385,
+        335594.79099999997,
+        335508.488,
+        335546.566,
+        335589.581,
+        335570.964,
+        335596.989,
+        335576.85400000005
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "acda41f0cd7f72d3b87afa63e5b2b5817ede0531c28e52e6591f9a57f2644b91",
+        "895bc06da3f61b2121d179798cb2918dce567d2972dbf53414f20469b68ca62b",
+        "e0c9bce4295c4729a5d7b498e8ffeb9bf96d5e3221a3c14a395ffd2197dc88dc",
+        "b67b0b5b0cb26fe611528be0e702ddffedfd6288e085c691b274e44ac4599438",
+        "720fbfb9d2a40fcca4095ad8e93be584b1b5f83bd58a3f4cfa309eb44e56ae46",
+        "a8ed1cd919d1bd77df60c0d497d0775977a2deabccb65f45ffbfedfcedb8e12c",
+        "8d2709ec5c799525f60ff9ea97fb2139d34712889c5616b61d7b8085c7e6ffbc",
+        "2b267e8da615e48f65239e00195c58ea7e0285b3ff7d989a5c021b74ef4de20d",
+        "140171dc2402e823a252d333ecf1726cc9247460e0a0237b62bb338830b33b12",
+        "e611f6357c0a99f1098bdb97f1f8de111edf225dd628982f196ff0a18dc885d8",
+        "cd96b73614e6ef546ce44fa5004fb5dbac00a9b85d2c96e95cd58f5f677223dd",
+        "4bc0a95b7525e916abdf3c00584f607ca96b4c8626f556c573b3475109ca82b8",
+        "d6d28d32ee68311fa22568fec53b75fd0cdf32f2d208f1f915fc0295ac2113b0",
+        "a9cdbb35904ca3cd4f32ee010e1ade3b3ab3c7dab55b2896e58495995008de53",
+        "5acc85a00e7be5485f617368af139d44160c53d7d210ca8442b13a7643f92119"
+      ],
+      "guard_sha256": "3c58b2f216d6a2340ac3ee8c748bd53b80e5a92cdd9cd2f596a85018dd0079be",
+      "seed": 4146608830,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 1.52587890625e-05,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s8192-n32-h24-float32-float32.tar.gz",
+      "portable_sha256": "97055f6d9b3260d8b6cc43796ae11220adbd710168469da1b25b0314ea3d72bf"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "ragged-s8192-n64-h12-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              12
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              8192,
+              12
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              65
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              1536
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              64,
+              12,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              8192,
+              12,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "65c81276f78375dd708e765001adfab0081d847b14003e45ff99ef97751220ee",
+      "latency_us": 302583.9097333334,
+      "samples": 15,
+      "latency_samples_us": [
+        302654.571,
+        302532.142,
+        302629.26399999997,
+        302537.33499999996,
+        302515.267,
+        302575.109,
+        302610.865,
+        302595.731,
+        302601.73099999997,
+        302611.918,
+        302576.10799999995,
+        302552.149,
+        302553.64400000003,
+        302579.96,
+        302632.852
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "cc4d922f51b9595b43d4f6ad7873136e045ca07c78d86af3d93b5e04a4e20f45",
+        "b312c5f537cc1189b372b2859960e086c8bc43dbd449965f150b528c62eecc2a",
+        "9c935502a6ecd1dcc9c05d8483fad699ffdb19a3d8593c45494a9552ed1a4d80",
+        "d2d384792c9ab133380060443ec3a32ae5130fa533c28b12e4a3857120475cc7",
+        "fffbcf33ca46e1ccc22b5ddaa81f4692e90a875d4e6a55bf7df1914b7bcff5ec",
+        "f862aeafa704b7da65d4ecc5dac564eaa8441448b3f69f9b5d46aeb61fa0936f",
+        "e861d4a261f28a9251d9a6069a8627ee76a976a4d66ef200d40f2f070b515737",
+        "e05acc5d29736e11d852cdc7c1c02eb324abe588a0e77bf50a1e5fab25986ac0",
+        "7ff76a37904152dab3e1439ec368db486cee04261b886412192365b49cfe6ea4",
+        "e2587448f07eca5d14b56908e9d2c446781df5598036005881cc7692b897bb8d",
+        "24dd5ad4e4de07ae842a167c276488a175c13d34d9758886867f718e37300d99",
+        "8173bbc0b33583732fbdeb57c6ae4c1369a20b32bc2078f95b52a439ed85a0d9",
+        "fba37f0811e386070bba77879234176bae4e00cea84591ccaef2f0e8334398d1",
+        "03300976f132e82e1a16bb3df3b339bb3b7a3d7e8c352b73141accc36772aba5",
+        "e7a9a004949428e0f571893cc2d3e747c2639edd0ced9888f7004ab127ea6134"
+      ],
+      "guard_sha256": "5ff08e222210a0ddc164a856f9956a2cf5f356ff774f52d7d11ff69ad0dc07f8",
+      "seed": 3193636177,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.62939453125e-06,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "ragged-s8192-n64-h12-float32-float32.tar.gz",
+      "portable_sha256": "4d4dd07d61b0f1f9362649a63a43e080c1d45784359199d83f5b1efd88709535"
+    },
+    {
+      "library": "torch-eager",
+      "op": "KDAAscFwdOp",
+      "case": "short-ragged-float32-float32",
+      "workload": {
+        "params": {
+          "a_log": [
+            [
+              4
+            ],
+            "float32"
+          ],
+          "beta": [
+            [
+              1,
+              15,
+              4
+            ],
+            "bfloat16"
+          ],
+          "cu_seqlens": [
+            [
+              6
+            ],
+            "int64"
+          ],
+          "dt_bias": [
+            [
+              512
+            ],
+            "float32"
+          ],
+          "final_state": [
+            [
+              5,
+              4,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "initial_state": [
+            [
+              5,
+              4,
+              128,
+              128
+            ],
+            "float32"
+          ],
+          "k": [
+            [
+              1,
+              15,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "o": [
+            [
+              1,
+              15,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "q": [
+            [
+              1,
+              15,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "raw_g": [
+            [
+              1,
+              15,
+              4,
+              128
+            ],
+            "float32"
+          ],
+          "v": [
+            [
+              1,
+              15,
+              4,
+              128
+            ],
+            "bfloat16"
+          ],
+          "validate_inputs": false
+        }
+      },
+      "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+      "measurement_id": "8e4d84bd5674ab2a9f652200ccf879432bfd610c24560b757c7e60c518b4f4b5",
+      "latency_us": 528.1290666666667,
+      "samples": 15,
+      "latency_samples_us": [
+        528.514,
+        529.338,
+        524.5840000000001,
+        531.576,
+        526.083,
+        528.1329999999999,
+        530.532,
+        524.101,
+        532.5699999999999,
+        523.8779999999999,
+        528.338,
+        529.866,
+        526.698,
+        530.898,
+        526.827
+      ],
+      "protocol": "ascend950-isolated-ffts-v3",
+      "parser_revision": "v3-distinct-ffts-plus-missing-named-aicpu-v1",
+      "profile_sha256": [
+        "7efc7dd949efe4b00b5d48c7804d2cefec1d331cfae20cf45cacb79b6a737316",
+        "57f12f714b1f42961525bcbb01f41ee43c26466b9b8a70309a96357ef24a0ad5",
+        "c5757bfb876df0957549b847132683b6c4763435545cc0baa541056c7484e936",
+        "0b33604f261e5adb1829a2e0d14899f83e9b424d31ab8d702327efe6123a9276",
+        "602b6715733901dd9c24b1bfafcf4e8566025178eaa18621d1aeadfb2b7c759f",
+        "f06ba227858e6dd3132b260edd09d883dd7adf94478621848253f7fd8bc2f602",
+        "e72300b6103d594f3aa9168e4520b56b9de348d299542708d0809eab7624dbad",
+        "8286f87a1d9678806c093d6aed50e57eef8006fc333adf86b8f68001196fc8ef",
+        "d00bdca30d9ada11fb215e346d234b4128f42bfc500b78d78906781042218f6e",
+        "9dcc9b8393772dc35a3867687fbe0f944d8ccff2f7f3f64465f0f87077f4a0cb",
+        "cba45300bd6d7ffeb41a7e46a319e3c4092425513179dd0107c31fb2552a512c",
+        "6f3a97e69a92f9829c0cf1ffba3026efc257f6b654045003331a369118cd5a22",
+        "3182d67418e157b0c258ccdadfa815b54bf835fa18727d80b77362bacbfdbd23",
+        "57374a9299f9e75dca68189b3a8b722eb4fc4d5057763e4470c6ff86ebc4114d",
+        "4fc2ccf507d58d026d683bdbebce47668dfda212a944690cf27f7d3e7ab3e0e8"
+      ],
+      "guard_sha256": "3bae5ff0278ed7aae8876532e88e64d0f3a29730866d074240de50f1b5d197a5",
+      "seed": 783034138,
+      "verification": {
+        "checked_outputs": 2,
+        "max_abs_err": 7.450580596923828e-09,
+        "total_outputs": 2,
+        "unchecked_reason": null
+      },
+      "portable_asset": "short-ragged-float32-float32.tar.gz",
+      "portable_sha256": "78142232b079b59a098fe9acb22044b749b3f5db09da5686db411ff9a75ee21c"
+    }
+  ]
+}
