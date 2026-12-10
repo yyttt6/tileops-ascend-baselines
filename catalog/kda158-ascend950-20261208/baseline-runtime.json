@@ -1,0 +1,19 @@
+{
+  "packages": {
+    "torch": "2.13.0+cpu",
+    "torch-npu": "2.13.0rc1",
+    "tilelang": "0.1.15"
+  },
+  "python": "3.12.15",
+  "lock_packages": {
+    "torch": "2.13.0+cpu",
+    "torch-npu": "2.13.0rc1",
+    "tilelang": "0.1.15"
+  },
+  "hardware": {
+    "model": "Ascend950DT_9582",
+    "cube": 32,
+    "vector": 64
+  },
+  "toolchain_lock_sha256": "f40732e6bda586255550f638bc8c03ba1983eb9b00848b1c3de23d9d2337243f"
+}
