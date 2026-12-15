@@ -1,0 +1,622 @@
+{
+  "source_tree": "5a61861a5c4e4dee87b66a7a427bba18b674ca12",
+  "candidate_tree": "f5aedcabd2e18fd1ecc8bf83e86fc17ef178cb0d",
+  "paired": 46,
+  "expected": 46,
+  "at_least_point_eight": 46,
+  "windows_per_provider": 690,
+  "pending": [],
+  "rows": [
+    {
+      "case": "boundary-s1-float32-float32",
+      "baseline_us": 44.98813333333333,
+      "tileops_us": 24.881266666666665,
+      "ratio": 1.808112663074495,
+      "candidate_stage_us": {
+        "additional_device_work": 2.2230000000000003,
+        "prepare_kernel": 13.890999999999998,
+        "state_kernel": 4.743533333333333,
+        "output_kernel": 4.023733333333333
+      },
+      "baseline_measurement_id": "f7f4c59d23469aefd6bb14b7aed0f47ed761467714431896380cc4eb46772f18",
+      "candidate_guard_sha256": "e13d75599ef8708fee773afa2ddd9a725b9bf604a8939e8fafaff90cfc3f0ea3"
+    },
+    {
+      "case": "short-ragged-float32-float32",
+      "baseline_us": 528.1290666666666,
+      "tileops_us": 27.656866666666666,
+      "ratio": 19.095766452213194,
+      "candidate_stage_us": {
+        "prepare_kernel": 14.591866666666663,
+        "state_kernel": 7.794333333333333,
+        "output_kernel": 5.270666666666667
+      },
+      "baseline_measurement_id": "8e4d84bd5674ab2a9f652200ccf879432bfd610c24560b757c7e60c518b4f4b5",
+      "candidate_guard_sha256": "22f58b2649624497a9bbfc48569c4cd4f91b655ecba0ee0400ba3ab420bfb00f"
+    },
+    {
+      "case": "boundary-s31-float32-float32",
+      "baseline_us": 1003.2338,
+      "tileops_us": 26.030933333333333,
+      "ratio": 38.540062592198,
+      "candidate_stage_us": {
+        "additional_device_work": 2.1889999999999996,
+        "prepare_kernel": 14.578266666666664,
+        "state_kernel": 4.854666666666667,
+        "output_kernel": 4.409000000000001
+      },
+      "baseline_measurement_id": "e16b64a6e4903093747e662eab57bf61fb04fba744b82b6b116fd767a8ca4549",
+      "candidate_guard_sha256": "0011d4a6cc76a00bdeb6acd189a355807e5b65893399f323fd038b01c716b7b9"
+    },
+    {
+      "case": "boundary-s32-float32-float32",
+      "baseline_us": 1037.3968666666667,
+      "tileops_us": 26.380333333333333,
+      "ratio": 39.32463072238158,
+      "candidate_stage_us": {
+        "additional_device_work": 2.2422666666666666,
+        "prepare_kernel": 14.939066666666667,
+        "state_kernel": 4.848733333333334,
+        "output_kernel": 4.350266666666666
+      },
+      "baseline_measurement_id": "aa5c5ee5e903e0cc0fb3953cb38cbcf3cf4ce128d3e2f54b89aa6e07a4014ecb",
+      "candidate_guard_sha256": "21881f2e208dc0a7b9ebbe7c6c5285b7f9b8515a1faac9958698a57b68fae4ef"
+    },
+    {
+      "case": "boundary-s33-float32-float32",
+      "baseline_us": 1070.9812,
+      "tileops_us": 26.223933333333335,
+      "ratio": 40.83983841732361,
+      "candidate_stage_us": {
+        "additional_device_work": 2.2036000000000002,
+        "prepare_kernel": 14.794533333333334,
+        "state_kernel": 4.9426,
+        "output_kernel": 4.2832
+      },
+      "baseline_measurement_id": "0e1d328c9c32558ef52d64d47bf5f19f4b08531d7bc6ff840a320144f99829e1",
+      "candidate_guard_sha256": "b7146a244e58b3b30e1437fc0d2e7fd8a649ee39a426002e4a0ca675a2b7547d"
+    },
+    {
+      "case": "boundary-s63-float32-float32",
+      "baseline_us": 2019.9116,
+      "tileops_us": 27.428533333333334,
+      "ratio": 73.64271269821208,
+      "candidate_stage_us": {
+        "additional_device_work": 2.2116,
+        "prepare_kernel": 15.709533333333335,
+        "state_kernel": 5.051466666666667,
+        "output_kernel": 4.455933333333332
+      },
+      "baseline_measurement_id": "33f12bd7ba6ea5a79b38303e94735c2999bd2efac22d7651aa6e4759947d7132",
+      "candidate_guard_sha256": "3c4437f753a056043693cfa01c7d7f4221a0bbbd1f650d8a2f8d8fabd2812042"
+    },
+    {
+      "case": "boundary-s64-float32-float32",
+      "baseline_us": 2060.7914,
+      "tileops_us": 26.7552,
+      "ratio": 77.02395795957422,
+      "candidate_stage_us": {
+        "additional_device_work": 2.0646,
+        "prepare_kernel": 15.349066666666666,
+        "state_kernel": 4.973933333333333,
+        "output_kernel": 4.3675999999999995
+      },
+      "baseline_measurement_id": "83b2429e35ec31ae2c1a29f94db95229008a9435f9d51caa7d11c44954ed81b3",
+      "candidate_guard_sha256": "5fd608dcd1cb701e3e205986e4fb1e141c0a44a7d78905ce3be21904f73a8768"
+    },
+    {
+      "case": "boundary-s65-float32-float32",
+      "baseline_us": 2092.482466666667,
+      "tileops_us": 29.088733333333334,
+      "ratio": 71.93446489018659,
+      "candidate_stage_us": {
+        "additional_device_work": 2.2886666666666664,
+        "prepare_kernel": 15.617199999999997,
+        "state_kernel": 6.707199999999999,
+        "output_kernel": 4.475666666666666
+      },
+      "baseline_measurement_id": "e466894072e953850aa5a2607c19ba672622009d43241381789fdf2b3c3f602a",
+      "candidate_guard_sha256": "ed89f1af3ee2efc6cfea0a7ec3dc9044f2f00a983a0cda3773e6b594a45f436f"
+    },
+    {
+      "case": "boundary-s127-float32-float32",
+      "baseline_us": 4062.0081333333333,
+      "tileops_us": 29.410133333333334,
+      "ratio": 138.11593736399246,
+      "candidate_stage_us": {
+        "additional_device_work": 2.1736666666666666,
+        "prepare_kernel": 16.1376,
+        "state_kernel": 6.6002,
+        "output_kernel": 4.498666666666666
+      },
+      "baseline_measurement_id": "de682c918bd0ab71461e2a5c32c81831c0a11bcebbb274897e4c37f463a50084",
+      "candidate_guard_sha256": "eca8ec0461d4773cda6e938104f00c0c1fcb6d96d7c4e247900eaf99a4cb76c2"
+    },
+    {
+      "case": "boundary-s128-float32-float32",
+      "baseline_us": 4108.7322,
+      "tileops_us": 29.215066666666665,
+      "ratio": 140.6374404987381,
+      "candidate_stage_us": {
+        "additional_device_work": 2.1454,
+        "prepare_kernel": 16.39313333333333,
+        "state_kernel": 6.226466666666666,
+        "output_kernel": 4.450066666666667
+      },
+      "baseline_measurement_id": "867a66663b2606db5c407b7d315eca4b078de1967554bb9c278a435f8bc701b1",
+      "candidate_guard_sha256": "a9b8e3236750936ac03e1dda6a3498b6551f7d94fed57ab33a6db36b11137110"
+    },
+    {
+      "case": "mixed-gate-dtype-bfloat16-bfloat16",
+      "baseline_us": 4116.8848,
+      "tileops_us": 30.652866666666668,
+      "ratio": 134.30668148492907,
+      "candidate_stage_us": {
+        "additional_device_work": 3.3018666666666663,
+        "prepare_kernel": 16.41013333333333,
+        "state_kernel": 6.162066666666666,
+        "output_kernel": 4.778800000000001
+      },
+      "baseline_measurement_id": "261553db42497f77950331b751a454338e2132528a1cde82bc21f6829a01779e",
+      "candidate_guard_sha256": "05908b4349b2981271101c06709e1a8c2bb09fb277e68ab169ae7b71697419dc"
+    },
+    {
+      "case": "mixed-gate-dtype-bfloat16-float32",
+      "baseline_us": 4118.5988,
+      "tileops_us": 28.944333333333333,
+      "ratio": 142.29378692432599,
+      "candidate_stage_us": {
+        "additional_device_work": 1.7515333333333332,
+        "prepare_kernel": 16.174866666666667,
+        "state_kernel": 6.5572,
+        "output_kernel": 4.4607333333333345
+      },
+      "baseline_measurement_id": "aeb9f9cae3aca39b08ccb2e5596deffab6aa39282c5d7d91c5c72149c9845f58",
+      "candidate_guard_sha256": "3f8d61a7f291728c09b158778acd246fd529e5e04f5e4b95343903f9af45ecec"
+    },
+    {
+      "case": "mixed-gate-dtype-float32-bfloat16",
+      "baseline_us": 4108.2952000000005,
+      "tileops_us": 29.364933333333333,
+      "ratio": 139.9048025536127,
+      "candidate_stage_us": {
+        "additional_device_work": 1.9418666666666666,
+        "prepare_kernel": 16.323199999999996,
+        "state_kernel": 6.7182666666666675,
+        "output_kernel": 4.381600000000001
+      },
+      "baseline_measurement_id": "5d9f83e289011a130717f1a697e07db2a2a0bf0ec3f934b9077e72cfdbca844a",
+      "candidate_guard_sha256": "c5b73f469fc5cbb62b5081d919418fd16d69fdc4aaa916dc5b79728d0074c55f"
+    },
+    {
+      "case": "boundary-s129-float32-float32",
+      "baseline_us": 4134.590666666667,
+      "tileops_us": 30.8946,
+      "ratio": 133.8289107697354,
+      "candidate_stage_us": {
+        "additional_device_work": 2.303533333333333,
+        "prepare_kernel": 15.8388,
+        "state_kernel": 8.131466666666668,
+        "output_kernel": 4.6208
+      },
+      "baseline_measurement_id": "2d8ee4aa481dae8030329bce9d03d8048c3854f180cf18bfc9011f6a29e5fa52",
+      "candidate_guard_sha256": "b6f33b06399e1c164d8c1fe3d0ed3d73252bda1aa6ddaff0abc80cb39466e35a"
+    },
+    {
+      "case": "empty-mixed-float32-float32",
+      "baseline_us": 4476.550133333333,
+      "tileops_us": 29.984933333333334,
+      "ratio": 149.29331619880205,
+      "candidate_stage_us": {
+        "prepare_kernel": 17.39206666666667,
+        "state_kernel": 7.602866666666667,
+        "output_kernel": 4.99
+      },
+      "baseline_measurement_id": "f55151dee55b1c36e5959f008ec0a6f5ddeeda68024aa0dc1b01cd5359568884",
+      "candidate_guard_sha256": "25242d8047248aef2a3dbaf0f8853b0a2c365bf84fd6b82ef9939246ab5a45ab"
+    },
+    {
+      "case": "empty-aligned-float32-float32",
+      "baseline_us": 6694.065933333333,
+      "tileops_us": 29.26706666666667,
+      "ratio": 228.72350036218182,
+      "candidate_stage_us": {
+        "prepare_kernel": 17.384866666666667,
+        "state_kernel": 6.6822,
+        "output_kernel": 5.200000000000001
+      },
+      "baseline_measurement_id": "e9725e92512e2afa31121aa1baba8b1259dc0c128b2cfb2ca8f6b472079ce45c",
+      "candidate_guard_sha256": "515d5717a4cfa873f0438e97cc7641617411d4b4c0ef0cb29f2f173ee8c391fb"
+    },
+    {
+      "case": "aligned-s1024-n16-h12-float32-float32",
+      "baseline_us": 37775.5658,
+      "tileops_us": 91.666,
+      "ratio": 412.10007854602577,
+      "candidate_stage_us": {
+        "prepare_kernel": 43.9628,
+        "state_kernel": 34.42926666666667,
+        "output_kernel": 13.273933333333334
+      },
+      "baseline_measurement_id": "221469efca0c62ff81fcbbe221943cdb6aa38dc03927bcbec172da17494b11d9",
+      "candidate_guard_sha256": "805a1ac68e01145d14190663735078ee16e619d06acd8488060569978d738a26"
+    },
+    {
+      "case": "ragged-s1024-n16-h12-float32-float32",
+      "baseline_us": 37768.44906666667,
+      "tileops_us": 139.20953333333333,
+      "ratio": 271.30648427813617,
+      "candidate_stage_us": {
+        "prepare_kernel": 69.26373333333333,
+        "state_kernel": 49.706133333333334,
+        "output_kernel": 20.239666666666665
+      },
+      "baseline_measurement_id": "f89e3e0e400924083653cb6b8116957adbaee62544537b457f1d0624db18eef9",
+      "candidate_guard_sha256": "e945151040926a599d52bce03ac416cd9cb68805968518d7706d1183f69a39f2"
+    },
+    {
+      "case": "aligned-s2048-n32-h24-float32-float32",
+      "baseline_us": 83844.0934,
+      "tileops_us": 334.0464,
+      "ratio": 250.99535094525788,
+      "candidate_stage_us": {
+        "prepare_kernel": 158.00759999999997,
+        "state_kernel": 130.0712,
+        "output_kernel": 45.967600000000004
+      },
+      "baseline_measurement_id": "52c4c54b41f5a57e49ff2e2c90776382b24848512161331f2c31152857508a7e",
+      "candidate_guard_sha256": "686f467b48c3cd9bbc8c1b45f1e49f01a1de50fe800103cb7a5bc6db80666b83"
+    },
+    {
+      "case": "ragged-s2048-n32-h24-float32-float32",
+      "baseline_us": 83823.69099999999,
+      "tileops_us": 489.6342,
+      "ratio": 171.19656061606804,
+      "candidate_stage_us": {
+        "prepare_kernel": 231.81540000000004,
+        "state_kernel": 190.05760000000004,
+        "output_kernel": 67.76119999999999
+      },
+      "baseline_measurement_id": "b2b2dc93563383dc5b31c9220ed8843ed39148cd8b2c4d8f3a67418e1ca61474",
+      "candidate_guard_sha256": "fb753412b4bb028f2b778685e7ef12e629e226f10dd884081ca6b8e4cac28d22"
+    },
+    {
+      "case": "aligned-s2048-n16-h48-float32-float32",
+      "baseline_us": 95874.19946666667,
+      "tileops_us": 562.8686666666666,
+      "ratio": 170.3313848227473,
+      "candidate_stage_us": {
+        "prepare_kernel": 281.13486666666665,
+        "state_kernel": 207.98826666666668,
+        "output_kernel": 73.74553333333333
+      },
+      "baseline_measurement_id": "697ddc7965dbc37d43b0a11a2ba8a82d400cc3f7c1313a3763d1d19549b190e9",
+      "candidate_guard_sha256": "fb44f3315f2ef9d0d141a7e4f7e0f6ad5020aba86d8a47da089711a0f1f9b1e7"
+    },
+    {
+      "case": "ragged-s2048-n16-h48-float32-float32",
+      "baseline_us": 95876.888,
+      "tileops_us": 724.8816666666667,
+      "ratio": 132.26557162203488,
+      "candidate_stage_us": {
+        "prepare_kernel": 365.3382,
+        "state_kernel": 254.88926666666669,
+        "output_kernel": 104.65420000000002
+      },
+      "baseline_measurement_id": "5649a3de97ad110e330982e6bea2470e6d0d3551a98c68a206b11ff5e0e56f4c",
+      "candidate_guard_sha256": "9d4452f3ce985d29c6b9e28da6d9b0261afd29385e9e4125f0a526e1b4cd3d47"
+    },
+    {
+      "case": "aligned-s4096-n16-h12-float32-float32",
+      "baseline_us": 150984.0998,
+      "tileops_us": 283.15793333333335,
+      "ratio": 533.2151496608841,
+      "candidate_stage_us": {
+        "prepare_kernel": 153.77253333333334,
+        "state_kernel": 90.25433333333334,
+        "output_kernel": 39.13106666666666
+      },
+      "baseline_measurement_id": "fcff89870a4fee3de2937fcea458d596d36cbd0bdffa4c894d8adffd3ad0c55d",
+      "candidate_guard_sha256": "5aacea7b2404452caa50491bec89185d3a920f4990d4a72939c2b558958edb37"
+    },
+    {
+      "case": "ragged-s4096-n16-h12-float32-float32",
+      "baseline_us": 151014.1342,
+      "tileops_us": 287.343,
+      "ratio": 525.5535516786558,
+      "candidate_stage_us": {
+        "prepare_kernel": 153.04053333333331,
+        "state_kernel": 95.15946666666667,
+        "output_kernel": 39.143
+      },
+      "baseline_measurement_id": "81fe060244974ad5304c284d47e8dd154bca7902b7f74a30bf6fa0a463a9e1cf",
+      "candidate_guard_sha256": "0d0ffb0e02684771619f51a5a873dcb2691cc1738f8b7d0dc700039cae9b2fa3"
+    },
+    {
+      "case": "aligned-s4096-n32-h24-float32-float32",
+      "baseline_us": 167476.2152,
+      "tileops_us": 605.3201333333334,
+      "ratio": 276.67378958263623,
+      "candidate_stage_us": {
+        "prepare_kernel": 308.2409333333334,
+        "state_kernel": 211.4532666666667,
+        "output_kernel": 85.62593333333334
+      },
+      "baseline_measurement_id": "c2e420dc6bcf72fa92ccf555abd7446ae0fa4624f52e7fa017be786b08e7d6ea",
+      "candidate_guard_sha256": "42bd77fd3137970000c61a6256a7f2fbcd0dd73e38ee80708433b55b15267eb7"
+    },
+    {
+      "case": "ragged-s4096-n32-h24-float32-float32",
+      "baseline_us": 167502.6646,
+      "tileops_us": 755.2328666666666,
+      "ratio": 221.78942680195857,
+      "candidate_stage_us": {
+        "prepare_kernel": 381.54259999999994,
+        "state_kernel": 265.80313333333334,
+        "output_kernel": 107.88713333333334
+      },
+      "baseline_measurement_id": "2a956c6af262b25195ca8347d90f85500bb016a63464f8963883d44839128e2b",
+      "candidate_guard_sha256": "0bd51078be321e37b1d713514627f0cb34ed7892842aaefb2057cfc4eff40186"
+    },
+    {
+      "case": "aligned-s4096-n64-h96-float32-float32",
+      "baseline_us": 240619.40433333334,
+      "tileops_us": 2602.2384,
+      "ratio": 92.4663183562787,
+      "candidate_stage_us": {
+        "prepare_kernel": 1152.1834666666668,
+        "state_kernel": 1131.2807333333333,
+        "output_kernel": 318.7742
+      },
+      "baseline_measurement_id": "cb93373b51bdee26b1c5c45c3e705250d94d4269292673b816c4c765f653c7b5",
+      "candidate_guard_sha256": "484fc2aa46db9044bc2989021f28926ec3ce902a25154666dcecd8cdc0c843ff"
+    },
+    {
+      "case": "ragged-s4096-n64-h96-float32-float32",
+      "baseline_us": 240630.76286666666,
+      "tileops_us": 3656.5397333333335,
+      "ratio": 65.80832711130027,
+      "candidate_stage_us": {
+        "prepare_kernel": 1702.1527999999998,
+        "state_kernel": 1422.6380666666666,
+        "output_kernel": 531.7488666666667
+      },
+      "baseline_measurement_id": "d2233cacc12c45eeddf38523bd50716cdb6a9f0d9df49d5936311ac88f03dfa0",
+      "candidate_guard_sha256": "f2486b86bf9dc44875a6f69d81a0fa1d4d4f809f4591869654ce631f25403a62"
+    },
+    {
+      "case": "aligned-s8192-n64-h12-float32-float32",
+      "baseline_us": 302552.86093333334,
+      "tileops_us": 611.329,
+      "ratio": 494.9100417832842,
+      "candidate_stage_us": {
+        "prepare_kernel": 314.2440666666667,
+        "state_kernel": 210.83866666666668,
+        "output_kernel": 86.24626666666666
+      },
+      "baseline_measurement_id": "f6412e2d63052e60cbc14922a414e701a9814f8ba14ff62461d961071d6515f4",
+      "candidate_guard_sha256": "1a3b872d37c6c8673e5a251f7c99c1375fa08d532247325773efe6ccce5c75bb"
+    },
+    {
+      "case": "ragged-s8192-n64-h12-float32-float32",
+      "baseline_us": 302583.90973333333,
+      "tileops_us": 776.9381333333333,
+      "ratio": 389.4568907760309,
+      "candidate_stage_us": {
+        "prepare_kernel": 396.1868666666667,
+        "state_kernel": 265.1202666666666,
+        "output_kernel": 115.63100000000001
+      },
+      "baseline_measurement_id": "65c81276f78375dd708e765001adfab0081d847b14003e45ff99ef97751220ee",
+      "candidate_guard_sha256": "f2f39260e7c01d3e33713b1f8e86efd9a767b781141909578e49c565b5c9c446"
+    },
+    {
+      "case": "aligned-s8192-n32-h24-float32-float32",
+      "baseline_us": 335546.0776,
+      "tileops_us": 1130.9750666666666,
+      "ratio": 296.68742264049916,
+      "candidate_stage_us": {
+        "prepare_kernel": 608.1668000000001,
+        "state_kernel": 357.79686666666663,
+        "output_kernel": 165.01140000000004
+      },
+      "baseline_measurement_id": "2b636c2a4bc317f7062c4f19fc12da3da7685b719a98a60c282a06d282fc9b97",
+      "candidate_guard_sha256": "e84d6c16fe99060b655aa727603906f24d2f8e3fc12800df072d28bd596ac297"
+    },
+    {
+      "case": "ragged-s8192-n32-h24-float32-float32",
+      "baseline_us": 335556.85846666666,
+      "tileops_us": 1145.8231333333333,
+      "ratio": 292.85222885184083,
+      "candidate_stage_us": {
+        "prepare_kernel": 603.6028666666667,
+        "state_kernel": 377.2030000000001,
+        "output_kernel": 165.0172666666667
+      },
+      "baseline_measurement_id": "c37a78d361fb7228abed0dd3573f38832370618b76661b3bfe45867592add31a",
+      "candidate_guard_sha256": "2700ffc81a7ec01546e06c353e2a0cbc9122d8fa9e56e3d865dbfafacafe835d"
+    },
+    {
+      "case": "aligned-s8192-n128-h96-float32-float32",
+      "baseline_us": 480795.254,
+      "tileops_us": 5668.058533333333,
+      "ratio": 84.82538618337958,
+      "candidate_stage_us": {
+        "prepare_kernel": 2481.6705333333334,
+        "state_kernel": 2244.2537333333335,
+        "output_kernel": 942.1342666666668
+      },
+      "baseline_measurement_id": "c3fd3f32df0a266e940039c92f71ee3fa81880792fec2f6b236eba4ecee909b7",
+      "candidate_guard_sha256": "c9801d206177d83a8ff9605f36b6b6baeaf349d537d56b831a91717d70acc518"
+    },
+    {
+      "case": "ragged-s8192-n128-h96-float32-float32",
+      "baseline_us": 480770.6787333333,
+      "tileops_us": 7859.403066666667,
+      "ratio": 61.17139872522634,
+      "candidate_stage_us": {
+        "prepare_kernel": 3625.2388666666675,
+        "state_kernel": 2851.6485999999995,
+        "output_kernel": 1382.5156000000002
+      },
+      "baseline_measurement_id": "867b6f2be6978f3cc5fb90e9a019a374c1ecc9c96a45da5aff4338c9d50192d3",
+      "candidate_guard_sha256": "ec82e7237a309153b6f5e796f0f2ecc3439da2c642e8e3ac277c61c130503c70"
+    },
+    {
+      "case": "aligned-s16384-n64-h12-float32-float32",
+      "baseline_us": 604555.3842666666,
+      "tileops_us": 1135.5480666666667,
+      "ratio": 532.3908357673513,
+      "candidate_stage_us": {
+        "prepare_kernel": 613.3563333333333,
+        "state_kernel": 358.2092,
+        "output_kernel": 163.98253333333335
+      },
+      "baseline_measurement_id": "b5a2a551afd8227c57b4499112ae63a831c4e6606cbb7d0f40afc0722e631413",
+      "candidate_guard_sha256": "a6cc20b178a5cc3b270d3d723d0de577b1bf4ab23b16ba4f9294d94f79e43231"
+    },
+    {
+      "case": "ragged-s16384-n64-h12-float32-float32",
+      "baseline_us": 603689.5048666666,
+      "tileops_us": 1157.1115333333332,
+      "ratio": 521.7211024831776,
+      "candidate_stage_us": {
+        "prepare_kernel": 615.5154,
+        "state_kernel": 377.3441333333333,
+        "output_kernel": 164.252
+      },
+      "baseline_measurement_id": "c9278e1f827f79c64b382b06c24c2f891bc2493ace29d55c45a5889bf7f5f5fd",
+      "candidate_guard_sha256": "c5ca9b9eea972f1bcc70873d2243b6015b5adf4252311bf0c381105f1ba82899"
+    },
+    {
+      "case": "aligned-s16384-n32-h24-float32-float32",
+      "baseline_us": 669638.4922666666,
+      "tileops_us": 2161.0525333333335,
+      "ratio": 309.8668273620249,
+      "candidate_stage_us": {
+        "prepare_kernel": 1186.3936666666666,
+        "state_kernel": 651.3130666666667,
+        "output_kernel": 323.3458
+      },
+      "baseline_measurement_id": "32da6daaa3bf2b258c632c385a331dbe3d807a38b0502d7438d622dfa866d99a",
+      "candidate_guard_sha256": "f3d33a2daa90ace94217b01ceba1067c09fddb9a8ce74fc1ee6b5f2868838abb"
+    },
+    {
+      "case": "ragged-s16384-n32-h24-float32-float32",
+      "baseline_us": 670113.3200000001,
+      "tileops_us": 2198.049,
+      "ratio": 304.86732552368034,
+      "candidate_stage_us": {
+        "prepare_kernel": 1177.137,
+        "state_kernel": 697.4984000000001,
+        "output_kernel": 323.41360000000003
+      },
+      "baseline_measurement_id": "103be1e4dc339264a1ca6724d689424dce0bda703792292b9dae3617e9f6f553",
+      "candidate_guard_sha256": "15bc328ce777165aebd63a3decd3c389c7021c8f749351d7f500902da102fd11"
+    },
+    {
+      "case": "aligned-s16384-n128-h96-float32-float32",
+      "baseline_us": 960202.09,
+      "tileops_us": 10102.243466666667,
+      "ratio": 95.04840119605907,
+      "candidate_stage_us": {
+        "prepare_kernel": 4945.979399999999,
+        "state_kernel": 3284.5848,
+        "output_kernel": 1871.6792666666668
+      },
+      "baseline_measurement_id": "6010aca9b678ff03732c5b496162118329beafa197c4f0205a49fd6d6a0f1f45",
+      "candidate_guard_sha256": "1344324367bb949551eea74b600b71bb20cba8f1020f5aa2a48db457cf8d8441"
+    },
+    {
+      "case": "ragged-s16384-n128-h96-float32-float32",
+      "baseline_us": 960211.2682666667,
+      "tileops_us": 12467.648333333333,
+      "ratio": 77.01622973271223,
+      "candidate_stage_us": {
+        "prepare_kernel": 6123.948333333335,
+        "state_kernel": 4052.3584,
+        "output_kernel": 2291.3415999999997
+      },
+      "baseline_measurement_id": "3af43b7ad378c757dfe600c81b3ab500f0225c955923788dac12f80dd926101f",
+      "candidate_guard_sha256": "460609bb33bbd93f5afe90dc2324581f1005e0a10fae485c888a08d2db0d434c"
+    },
+    {
+      "case": "aligned-s32768-n128-h12-float32-float32",
+      "baseline_us": 1209231.0236,
+      "tileops_us": 2486.7906,
+      "ratio": 486.26169955765477,
+      "candidate_stage_us": {
+        "prepare_kernel": 1308.8495333333335,
+        "state_kernel": 711.4197999999999,
+        "output_kernel": 466.52126666666663
+      },
+      "baseline_measurement_id": "b26113cc051ba63b5a336b947544185d6b5238df6cf4e512cde9a752c998dc60",
+      "candidate_guard_sha256": "534fcb9761f90cef29627048b72bdb1e2e2a3a8d9e60ed722cfacbdd49dda18a"
+    },
+    {
+      "case": "ragged-s32768-n128-h12-float32-float32",
+      "baseline_us": 1209541.7400666666,
+      "tileops_us": 2523.0268,
+      "ratio": 479.40106703054704,
+      "candidate_stage_us": {
+        "prepare_kernel": 1306.1782666666666,
+        "state_kernel": 749.8942666666667,
+        "output_kernel": 466.9542666666667
+      },
+      "baseline_measurement_id": "2c685a90019292f564c0e5928376b105d146947f8cfa7689a57b5263eaed8dc3",
+      "candidate_guard_sha256": "f64ee72385fa3f993969e97bdbb208868bb913db964f9ae1f53aa2e77227d8dc"
+    },
+    {
+      "case": "aligned-s32768-n64-h48-float32-float32",
+      "baseline_us": 1533812.0061333333,
+      "tileops_us": 8411.382466666668,
+      "ratio": 182.34957359407355,
+      "candidate_stage_us": {
+        "prepare_kernel": 4545.345000000001,
+        "state_kernel": 2613.9738666666667,
+        "output_kernel": 1252.0636
+      },
+      "baseline_measurement_id": "1e9fe429aa394c1f93bf1913d616518d3929ab8294e8d278b4c425b220d9500a",
+      "candidate_guard_sha256": "5b4219c83e9cbad8289324a5b452278b381c3e0b6ac52ca22b5b4ddf82c36222"
+    },
+    {
+      "case": "ragged-s32768-n64-h48-float32-float32",
+      "baseline_us": 1534314.2062666668,
+      "tileops_us": 8417.7218,
+      "ratio": 182.2719071407975,
+      "candidate_stage_us": {
+        "prepare_kernel": 4547.573266666668,
+        "state_kernel": 2617.447733333333,
+        "output_kernel": 1252.7008
+      },
+      "baseline_measurement_id": "8e1661aee8f59e379621aced3945b221d2ea53dec88808fa9e88968eb5302819",
+      "candidate_guard_sha256": "379c8bc8c956ec601d8faa07ca4167a4baa0ab8b2e73096d393cac88aeb63521"
+    },
+    {
+      "case": "aligned-s65536-n128-h96-float32-float32",
+      "baseline_us": 3829821.8412666665,
+      "tileops_us": 37730.9236,
+      "ratio": 101.5035275008923,
+      "candidate_stage_us": {
+        "prepare_kernel": 19788.598533333334,
+        "state_kernel": 10483.538133333333,
+        "output_kernel": 7458.786933333334
+      },
+      "baseline_measurement_id": "fae4c3b2bcb0119b4f4e7d194a558b12f3be858a37cced73549a938f146bf9fe",
+      "candidate_guard_sha256": "80b218a3f6551775cc05fbb24809b7399367def232581522dac89ad1753e2d17"
+    },
+    {
+      "case": "ragged-s65536-n128-h96-float32-float32",
+      "baseline_us": 3829602.8212,
+      "tileops_us": 37728.644733333334,
+      "ratio": 101.50385332597273,
+      "candidate_stage_us": {
+        "prepare_kernel": 19780.542400000002,
+        "state_kernel": 10487.618133333333,
+        "output_kernel": 7460.484200000001
+      },
+      "baseline_measurement_id": "d16996b9826776da5eb78f63987f02d000206e92eadaac1479193cf08453a230",
+      "candidate_guard_sha256": "805f031d582b09e609e76cfa7956b1ec33b04be3544a9204f05b346352d934a6"
+    }
+  ]
+}
