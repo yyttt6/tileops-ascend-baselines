@@ -1,0 +1,242 @@
+[
+  {
+    "op": "DSASeparateKVFwdOp",
+    "case_id": "sparse-decode-kv64k",
+    "params": {
+      "q": [
+        [
+          1,
+          64,
+          2,
+          256
+        ],
+        "bfloat16"
+      ],
+      "k": [
+        [
+          1,
+          64,
+          65536,
+          256
+        ],
+        "bfloat16"
+      ],
+      "v": [
+        [
+          1,
+          64,
+          65536,
+          256
+        ],
+        "bfloat16"
+      ],
+      "indices": [
+        [
+          1,
+          2,
+          2048
+        ],
+        "int32"
+      ],
+      "attention_mask": [
+        [
+          1,
+          1,
+          2,
+          65536
+        ],
+        "bool"
+      ],
+      "o": [
+        [
+          1,
+          2,
+          64,
+          256
+        ],
+        "bfloat16"
+      ]
+    },
+    "seed": 2380407619
+  },
+  {
+    "op": "DSASeparateKVFwdOp",
+    "case_id": "sparse-unaligned-kv64k",
+    "params": {
+      "q": [
+        [
+          1,
+          64,
+          8,
+          256
+        ],
+        "bfloat16"
+      ],
+      "k": [
+        [
+          1,
+          64,
+          65537,
+          256
+        ],
+        "bfloat16"
+      ],
+      "v": [
+        [
+          1,
+          64,
+          65537,
+          256
+        ],
+        "bfloat16"
+      ],
+      "indices": [
+        [
+          1,
+          8,
+          2048
+        ],
+        "int32"
+      ],
+      "attention_mask": [
+        [
+          1,
+          1,
+          8,
+          65537
+        ],
+        "bool"
+      ],
+      "o": [
+        [
+          1,
+          8,
+          64,
+          256
+        ],
+        "bfloat16"
+      ]
+    },
+    "seed": 2979425001
+  },
+  {
+    "op": "DSASeparateKVFwdOp",
+    "case_id": "sparse-batch-two-kv32k",
+    "params": {
+      "q": [
+        [
+          2,
+          64,
+          4,
+          256
+        ],
+        "bfloat16"
+      ],
+      "k": [
+        [
+          2,
+          64,
+          32769,
+          256
+        ],
+        "bfloat16"
+      ],
+      "v": [
+        [
+          2,
+          64,
+          32769,
+          256
+        ],
+        "bfloat16"
+      ],
+      "indices": [
+        [
+          2,
+          4,
+          2048
+        ],
+        "int32"
+      ],
+      "attention_mask": [
+        [
+          2,
+          1,
+          4,
+          32769
+        ],
+        "bool"
+      ],
+      "o": [
+        [
+          2,
+          4,
+          64,
+          256
+        ],
+        "bfloat16"
+      ]
+    },
+    "seed": 3040783070
+  },
+  {
+    "op": "DSASeparateKVFwdOp",
+    "case_id": "long-mask-cache",
+    "params": {
+      "q": [
+        [
+          1,
+          64,
+          4,
+          256
+        ],
+        "bfloat16"
+      ],
+      "k": [
+        [
+          1,
+          64,
+          32769,
+          256
+        ],
+        "bfloat16"
+      ],
+      "v": [
+        [
+          1,
+          64,
+          32769,
+          256
+        ],
+        "bfloat16"
+      ],
+      "indices": [
+        [
+          1,
+          4,
+          2048
+        ],
+        "int32"
+      ],
+      "attention_mask": [
+        [
+          1,
+          1,
+          4,
+          32769
+        ],
+        "bool"
+      ],
+      "o": [
+        [
+          1,
+          4,
+          64,
+          256
+        ],
+        "bfloat16"
+      ]
+    },
+    "seed": 751034425
+  }
+]
